@@ -6,5 +6,5 @@ def anagram_groups(words: list) -> list:
     tmp = ''.join(sorted(w))
     grouped_dict[tmp].append(w)
 
-  out = [sorted(v) for k, v in grouped_dict.items()]
+  out = [sorted(v) for v in grouped_dict.values()]
   return sorted(out)
