@@ -1,5 +1,3 @@
-import re
-
 def is_palindrome(s: str) -> bool:
   s_cleaned = ''.join([x for x in s.lower() if x.isalnum()])
   
