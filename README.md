@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Ad Revenue by Age Bucket](./practice/spark/ad-revenue-by-age-bucket) | Spark | Medium | 2026-11-30 |
 | [Read Both Ways](./practice/python/read-both-ways) | Python | Easy | 2026-11-30 |
 | [Ad Revenue by Age Bucket](./practice/sql/ad-revenue-by-age-bucket) | SQL | Medium | 2026-11-30 |
 | [Daily Error Count Change](./practice/spark/daily-error-count-change) | Spark | Medium | 2026-11-29 |
