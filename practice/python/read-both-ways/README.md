@@ -1,0 +1,17 @@
+# Read Both Ways
+
+*Placeholders hide in plain sight. The symmetric ones give themselves away.*
+
+[Python · Easy · on DataDriven](https://datadriven.io/problems/read_both_ways)
+
+## How it went
+
+| | |
+|---|---|
+| Solved | 2026-11-30 |
+| Accepted | on the first submission |
+| Time | 33 min |
+| Hints | 1 hint |
+| Concepts | Boolean Operators, Iteration, Conditionals, Lists, List Modification, Strings, String Methods, Splitting & Joining, Variables |
+
+The accepted solution is in [`solution.py`](./solution.py).
