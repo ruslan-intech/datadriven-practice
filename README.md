@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Who Comes Early](./practice/spark/who-comes-early) | Spark | Easy | 2026-12-02 |
 | [The Disputed Fare](./practice/python/the-disputed-fare) | Python | Medium | 2026-12-02 |
 | [Who Comes Early](./practice/sql/who-comes-early) | SQL | Easy | 2026-12-02 |
 | [Session-Fit Content](./practice/sql/session-fit-content) | SQL | Easy | 2026-12-01 |
