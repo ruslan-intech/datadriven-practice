@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Who Comes Early](./practice/sql/who-comes-early) | SQL | Easy | 2026-12-02 |
 | [Session-Fit Content](./practice/sql/session-fit-content) | SQL | Easy | 2026-12-01 |
 | [The Row Count Surprise](./practice/sql/the-row-count-surprise) | SQL | Easy | 2026-11-30 |
 | [Ad Revenue by Age Bucket](./practice/spark/ad-revenue-by-age-bucket) | Spark | Medium | 2026-11-30 |
