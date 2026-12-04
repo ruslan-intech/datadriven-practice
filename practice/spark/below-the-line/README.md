@@ -2,7 +2,7 @@
 
 *Low severity. High volume.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/below_the_line)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/below_the_line)
 
 ## How it went
 
