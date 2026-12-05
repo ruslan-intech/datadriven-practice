@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Flag Check](./practice/spark/flag-check) | Spark | Easy | 2026-12-05 |
 | [The Value Sorter](./practice/python/the-value-sorter) | Python | Easy | 2026-12-05 |
 | [Flag Check](./practice/sql/flag-check) | SQL | Easy | 2026-12-05 |
 | [Recent Price Drops](./practice/spark/recent-price-drops) | Spark | Medium | 2026-12-04 |
