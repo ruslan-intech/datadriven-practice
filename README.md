@@ -119,7 +119,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Returning Buyers](./practice/sql/returning-buyers) | SQL | Medium | 2026-11-02 |
 | [Below the Line](./practice/sql/below-the-line) | SQL | Medium | 2026-11-02 |
 | [Tiers of Want](./practice/sql/tiers-of-want) | SQL | Hard | 2026-10-30 |
-| [Single File](./practice/python/single-file) | Python | Easy | 2026-10-30 |
+| [Single File](./practice/python/single-file) | Python | Medium | 2026-10-30 |
 | [Left On](./practice/sql/left-on) | SQL | Hard | 2026-10-29 |
 | [Platform Speed](./practice/sql/platform-speed) | SQL | Medium | 2026-10-12 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-10-12 |
