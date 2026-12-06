@@ -2,7 +2,7 @@
 
 *Two dictionaries. What do they share?*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/dictionary_key_intersection)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/dictionary_key_intersection)
 
 ## How it went
 
