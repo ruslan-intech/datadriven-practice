@@ -24,7 +24,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [The Row Count Surprise](./practice/sql/the-row-count-surprise) | SQL | Easy | 2026-11-30 |
 | [Ad Revenue by Age Bucket](./practice/spark/ad-revenue-by-age-bucket) | Spark | Medium | 2026-11-30 |
 | [Read Both Ways](./practice/python/read-both-ways) | Python | Easy | 2026-11-30 |
-| [Ad Revenue by Age Bucket](./practice/sql/ad-revenue-by-age-bucket) | SQL | Medium | 2026-11-30 |
+| [Ad Revenue by Age Bucket](./practice/sql/ad-revenue-by-age-bucket) | SQL | Easy | 2026-11-30 |
 | [Daily Error Count Change](./practice/spark/daily-error-count-change) | Spark | Medium | 2026-11-29 |
 | [Daily Error Count Change](./practice/sql/daily-error-count-change) | SQL | Medium | 2026-11-29 |
 | [The First Door](./practice/spark/the-first-door) | Spark | Medium | 2026-11-29 |
