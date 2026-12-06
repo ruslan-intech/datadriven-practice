@@ -2,7 +2,7 @@
 
 *Every share you own, priced at today's close. Tally the gains.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/closing_bell)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/closing_bell)
 
 ## How it went
 
