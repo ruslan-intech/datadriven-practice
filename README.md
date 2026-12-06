@@ -123,7 +123,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Left On](./practice/sql/left-on) | SQL | Medium | 2026-10-29 |
 | [Platform Speed](./practice/sql/platform-speed) | SQL | Medium | 2026-10-12 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-10-12 |
-| [Top 2 Busiest API Slots](./practice/sql/top-2-busiest-api-slots) | SQL | Medium | 2026-10-11 |
+| [Top 2 Busiest API Slots](./practice/sql/top-2-busiest-api-slots) | SQL | Hard | 2026-10-11 |
 | [Average Accuracy by Framework](./practice/sql/average-accuracy-by-framework) | SQL | Hard | 2026-10-10 |
 | [Tokens With Non-Read Scope Prefix](./practice/sql/tokens-with-non-read-scope-prefix) | SQL | Easy | 2026-10-10 |
 | [Footprints in the Feed](./practice/python/footprints-in-the-feed) | Python | Medium | 2026-10-09 |
