@@ -2,7 +2,7 @@
 
 *In grade-school subtraction you scribble a mark each time you borrow. Recover those marks.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/carry_the_one)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/carry_the_one)
 
 ## How it went
 
