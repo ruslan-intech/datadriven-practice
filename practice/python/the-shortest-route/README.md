@@ -2,7 +2,7 @@
 
 *Fewer hops is always better.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_shortest_route)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_shortest_route)
 
 ## How it went
 
