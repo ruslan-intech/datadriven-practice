@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The High Rollers](./practice/python/the-high-rollers) | Python | Medium | 2026-12-06 |
 | [Once and Only Once](./practice/sql/once-and-only-once) | SQL | Medium | 2026-12-06 |
 | [Flag Check](./practice/spark/flag-check) | Spark | Easy | 2026-12-05 |
 | [The Value Sorter](./practice/python/the-value-sorter) | Python | Medium | 2026-12-05 |
