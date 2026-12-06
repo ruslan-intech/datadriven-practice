@@ -138,7 +138,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Sirens and Smoke](./practice/sql/sirens-and-smoke) | SQL | Easy | 2026-10-05 |
 | [The Tail Finder](./practice/python/the-tail-finder) | Python | Medium | 2026-10-05 |
 | [Longest Running Pipeline](./practice/sql/longest-running-pipeline) | SQL | Medium | 2026-10-05 |
-| [Above the Title](./practice/python/above-the-title) | Python | Medium | 2026-10-04 |
+| [Above the Title](./practice/python/above-the-title) | Python | Hard | 2026-10-04 |
 | [The Ones Nobody Calls](./practice/sql/the-ones-nobody-calls) | SQL | Hard | 2026-10-04 |
 | [The Merge Counter](./practice/sql/the-merge-counter) | SQL | Hard | 2026-10-04 |
 | [The Tree Measurer](./practice/python/the-tree-measurer) | Python | Medium | 2026-10-03 |
