@@ -2,7 +2,7 @@
 
 *A hold on your money is never a single moment. Rebuild the windows it actually lived in.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/what_the_card_remembers)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/what_the_card_remembers)
 
 ## How it went
 
