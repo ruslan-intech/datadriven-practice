@@ -2,7 +2,7 @@
 
 *Most users look once and leave. A few never stop looking.*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/the_relentless_searchers)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/the_relentless_searchers)
 
 ## How it went
 
