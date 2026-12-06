@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [The Field Counter](./practice/python/the-field-counter) | Python | Easy | 2026-12-03 |
 | [Who Comes Early](./practice/spark/who-comes-early) | Spark | Easy | 2026-12-02 |
 | [The Disputed Fare](./practice/python/the-disputed-fare) | Python | Medium | 2026-12-02 |
-| [Who Comes Early](./practice/sql/who-comes-early) | SQL | Easy | 2026-12-02 |
+| [Who Comes Early](./practice/sql/who-comes-early) | SQL | Hard | 2026-12-02 |
 | [Session-Fit Content](./practice/sql/session-fit-content) | SQL | Medium | 2026-12-01 |
 | [The Row Count Surprise](./practice/sql/the-row-count-surprise) | SQL | Easy | 2026-11-30 |
 | [Ad Revenue by Age Bucket](./practice/spark/ad-revenue-by-age-bucket) | Spark | Easy | 2026-11-30 |
