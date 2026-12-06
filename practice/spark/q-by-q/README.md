@@ -2,7 +2,7 @@
 
 *13 weeks. This is how the team spent them.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/q_by_q)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/q_by_q)
 
 ## How it went
 
