@@ -2,7 +2,7 @@
 
 *Different spellings, same letters - they belong together.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_word_families)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_word_families)
 
 ## How it went
 
