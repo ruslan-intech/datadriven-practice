@@ -2,7 +2,7 @@
 
 *What collects in the valleys after the rain?*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/the_trapped_pool)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_trapped_pool)
 
 ## How it went
 
