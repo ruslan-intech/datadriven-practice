@@ -47,7 +47,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [10 Lowest Uptime Services](./practice/sql/10-lowest-uptime-services) | SQL | Medium | 2026-11-24 |
 | [Closing Bell](./practice/python/closing-bell) | Python | Medium | 2026-11-24 |
 | [Biggest Deployment Decline](./practice/sql/biggest-deployment-decline) | SQL | Medium | 2026-11-24 |
-| [Bronze Medal](./practice/sql/bronze-medal) | SQL | Easy | 2026-11-23 |
+| [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-11-23 |
 | [Top Product Categories](./practice/spark/top-product-categories) | Spark | Easy | 2026-11-23 |
 | [Top Product Categories](./practice/sql/top-product-categories) | SQL | Easy | 2026-11-23 |
 | [Q by Q](./practice/spark/q-by-q) | Spark | Medium | 2026-11-22 |
