@@ -31,7 +31,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [The First Door](./practice/sql/the-first-door) | SQL | Medium | 2026-11-29 |
 | [Error Severity Buckets](./practice/spark/error-severity-buckets) | Spark | Easy | 2026-11-28 |
 | [Hidden Depths](./practice/python/hidden-depths) | Python | Medium | 2026-11-28 |
-| [Error Severity Buckets](./practice/sql/error-severity-buckets) | SQL | Easy | 2026-11-28 |
+| [Error Severity Buckets](./practice/sql/error-severity-buckets) | SQL | Hard | 2026-11-28 |
 | [Only Here](./practice/spark/only-here) | Spark | Hard | 2026-11-27 |
 | [Only Here](./practice/sql/only-here) | SQL | Hard | 2026-11-27 |
 | [Cloud Cost Trend Analysis](./practice/spark/cloud-cost-trend-analysis) | Spark | Medium | 2026-11-27 |
