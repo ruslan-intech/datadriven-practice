@@ -140,7 +140,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Longest Running Pipeline](./practice/sql/longest-running-pipeline) | SQL | Medium | 2026-10-05 |
 | [Above the Title](./practice/python/above-the-title) | Python | Medium | 2026-10-04 |
 | [The Ones Nobody Calls](./practice/sql/the-ones-nobody-calls) | SQL | Medium | 2026-10-04 |
-| [The Merge Counter](./practice/sql/the-merge-counter) | SQL | Easy | 2026-10-04 |
+| [The Merge Counter](./practice/sql/the-merge-counter) | SQL | Hard | 2026-10-04 |
 | [The Tree Measurer](./practice/python/the-tree-measurer) | Python | Medium | 2026-10-03 |
 | [Non-Bot Acknowledged Alerts](./practice/sql/non-bot-acknowledged-alerts) | SQL | Medium | 2026-10-03 |
 | [Verbose by Design](./practice/sql/verbose-by-design) | SQL | Hard | 2026-10-03 |
