@@ -134,7 +134,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Until Relieved](./practice/sql/until-relieved) | SQL | Medium | 2026-10-08 |
 | [The Throttle Ceiling](./practice/python/the-throttle-ceiling) | Python | Medium | 2026-10-06 |
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-10-06 |
-| [After the Cutoff](./practice/sql/after-the-cutoff) | SQL | Easy | 2026-10-06 |
+| [After the Cutoff](./practice/sql/after-the-cutoff) | SQL | Hard | 2026-10-06 |
 | [Sirens and Smoke](./practice/sql/sirens-and-smoke) | SQL | Hard | 2026-10-05 |
 | [The Tail Finder](./practice/python/the-tail-finder) | Python | Medium | 2026-10-05 |
 | [Longest Running Pipeline](./practice/sql/longest-running-pipeline) | SQL | Medium | 2026-10-05 |
