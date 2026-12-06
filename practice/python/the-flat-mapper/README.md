@@ -2,7 +2,7 @@
 
 *Nested values. One flat stream out.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_flat_mapper)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/the_flat_mapper)
 
 ## How it went
 

@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [The Value Sorter](./practice/python/the-value-sorter) | Python | Easy | 2026-12-05 |
 | [Flag Check](./practice/sql/flag-check) | SQL | Easy | 2026-12-05 |
 | [Recent Price Drops](./practice/spark/recent-price-drops) | Spark | Medium | 2026-12-04 |
-| [The Flat Mapper](./practice/python/the-flat-mapper) | Python | Medium | 2026-12-04 |
+| [The Flat Mapper](./practice/python/the-flat-mapper) | Python | Easy | 2026-12-04 |
 | [Recent Price Drops](./practice/sql/recent-price-drops) | SQL | Hard | 2026-12-04 |
 | [Against the Grain](./practice/python/against-the-grain) | Python | Medium | 2026-12-03 |
 | [Below the Line](./practice/spark/below-the-line) | Spark | Easy | 2026-12-03 |
