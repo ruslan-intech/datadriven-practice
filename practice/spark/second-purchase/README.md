@@ -2,7 +2,7 @@
 
 *The first buy is curiosity. The second is commitment.*
 
-[Spark · Hard · on DataDriven](https://datadriven.io/problems/second_purchase)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/second_purchase)
 
 ## How it went
 
