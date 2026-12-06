@@ -71,7 +71,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Power Users](./practice/sql/power-users) | SQL | Medium | 2026-11-18 |
 | [Where Quality Breaks](./practice/spark/where-quality-breaks) | Spark | Easy | 2026-11-17 |
 | [The Merge Champion](./practice/python/the-merge-champion) | Python | Medium | 2026-11-17 |
-| [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Easy | 2026-11-17 |
+| [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-11-17 |
 | [The Type Sorter](./practice/python/the-type-sorter) | Python | Easy | 2026-11-16 |
 | [The Extremes](./practice/spark/the-extremes) | Spark | Medium | 2026-11-16 |
 | [The Extremes](./practice/sql/the-extremes) | SQL | Medium | 2026-11-16 |
