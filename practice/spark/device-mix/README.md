@@ -2,7 +2,7 @@
 
 *The device breakdown before the redesign.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/device_mix)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/device_mix)
 
 ## How it went
 
