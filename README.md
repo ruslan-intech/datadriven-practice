@@ -60,7 +60,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Two Sides of the Ledger](./practice/sql/two-sides-of-the-ledger) | SQL | Hard | 2026-11-20 |
 | [Carry the One](./practice/python/carry-the-one) | Python | Medium | 2026-11-20 |
 | [Device Mix](./practice/spark/device-mix) | Spark | Easy | 2026-11-20 |
-| [Device Mix](./practice/sql/device-mix) | SQL | Easy | 2026-11-20 |
+| [Device Mix](./practice/sql/device-mix) | SQL | Medium | 2026-11-20 |
 | [Customer Full Name Concat](./practice/spark/customer-full-name-concat) | Spark | Medium | 2026-11-19 |
 | [Customer Full Name Concat](./practice/sql/customer-full-name-concat) | SQL | Medium | 2026-11-19 |
 | [Days with More Edited Than Unedited Messages](./practice/spark/days-with-more-edited-than-unedited-messages) | Spark | Medium | 2026-11-19 |
