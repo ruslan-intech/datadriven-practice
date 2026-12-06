@@ -2,7 +2,7 @@
 
 *The price just dropped. Who noticed?*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/recent_price_drops)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/recent_price_drops)
 
 ## How it went
 
