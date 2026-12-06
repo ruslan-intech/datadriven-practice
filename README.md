@@ -81,7 +81,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [The Original Keeper](./practice/python/the-original-keeper) | Python | Easy | 2026-11-14 |
 | [Follow the Money](./practice/spark/follow-the-money) | Spark | Easy | 2026-11-14 |
 | [Follow the Money](./practice/sql/follow-the-money) | SQL | Easy | 2026-11-14 |
-| [Unbroken](./practice/python/unbroken) | Python | Easy | 2026-11-13 |
+| [Unbroken](./practice/python/unbroken) | Python | Hard | 2026-11-13 |
 | [The Floor Price](./practice/spark/the-floor-price) | Spark | Medium | 2026-11-13 |
 | [The Floor Price](./practice/sql/the-floor-price) | SQL | Medium | 2026-11-13 |
 | [Radio Silence](./practice/spark/radio-silence) | Spark | Hard | 2026-11-12 |
