@@ -29,7 +29,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Daily Error Count Change](./practice/sql/daily-error-count-change) | SQL | Medium | 2026-11-29 |
 | [The First Door](./practice/spark/the-first-door) | Spark | Medium | 2026-11-29 |
 | [The First Door](./practice/sql/the-first-door) | SQL | Medium | 2026-11-29 |
-| [Error Severity Buckets](./practice/spark/error-severity-buckets) | Spark | Easy | 2026-11-28 |
+| [Error Severity Buckets](./practice/spark/error-severity-buckets) | Spark | Hard | 2026-11-28 |
 | [Hidden Depths](./practice/python/hidden-depths) | Python | Medium | 2026-11-28 |
 | [Error Severity Buckets](./practice/sql/error-severity-buckets) | SQL | Hard | 2026-11-28 |
 | [Only Here](./practice/spark/only-here) | Spark | Hard | 2026-11-27 |
