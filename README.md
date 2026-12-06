@@ -93,7 +93,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Monthly Running Total](./practice/sql/monthly-running-total) | SQL | Medium | 2026-11-10 |
 | [Point of Entry](./practice/spark/point-of-entry) | Spark | Hard | 2026-11-10 |
 | [Point of Entry](./practice/sql/point-of-entry) | SQL | Hard | 2026-11-10 |
-| [The Log Pulse](./practice/python/the-log-pulse) | Python | Easy | 2026-11-09 |
+| [The Log Pulse](./practice/python/the-log-pulse) | Python | Hard | 2026-11-09 |
 | [The Word Families](./practice/python/the-word-families) | Python | Hard | 2026-11-09 |
 | [Second Purchase](./practice/spark/second-purchase) | Spark | Medium | 2026-11-09 |
 | [Second Purchase](./practice/sql/second-purchase) | SQL | Medium | 2026-11-09 |
