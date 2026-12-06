@@ -131,7 +131,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Campaign Bookend Engagement](./practice/sql/campaign-bookend-engagement) | SQL | Hard | 2026-10-09 |
 | [First Time Learners Per Day](./practice/sql/first-time-learners-per-day) | SQL | Medium | 2026-10-08 |
 | [The Even Checkpoint](./practice/python/the-even-checkpoint) | Python | Easy | 2026-10-08 |
-| [Until Relieved](./practice/sql/until-relieved) | SQL | Medium | 2026-10-08 |
+| [Until Relieved](./practice/sql/until-relieved) | SQL | Hard | 2026-10-08 |
 | [The Throttle Ceiling](./practice/python/the-throttle-ceiling) | Python | Medium | 2026-10-06 |
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-10-06 |
 | [After the Cutoff](./practice/sql/after-the-cutoff) | SQL | Hard | 2026-10-06 |

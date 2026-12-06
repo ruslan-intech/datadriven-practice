@@ -2,7 +2,7 @@
 
 *Every deploy stands its post until the next one arrives. Find the ones that stood longest.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/until_relieved)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/until_relieved)
 
 ## How it went
 
