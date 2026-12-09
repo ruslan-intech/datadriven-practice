@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Running Total](./practice/python/the-running-total) | Python | Easy | 2026-12-09 |
 | [The Rotated Array](./practice/python/the-rotated-array) | Python | Medium | 2026-12-08 |
 | [Top Repos by Successful Builds](./practice/spark/top-repos-by-successful-builds) | Spark | Easy | 2026-12-08 |
 | [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-12-08 |
