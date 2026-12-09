@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Quantile Calculator](./practice/python/quantile-calculator) | Python | Hard | 2026-12-09 |
 | [Proof of Presence](./practice/spark/proof-of-presence) | Spark | Hard | 2026-12-09 |
 | [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Hard | 2026-12-09 |
 | [The Running Total](./practice/python/the-running-total) | Python | Easy | 2026-12-09 |
