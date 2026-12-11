@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Spending by Account Status](./practice/sql/spending-by-account-status) | SQL | Medium | 2026-12-11 |
 | [Top Percentile Spenders](./practice/sql/top-percentile-spenders) | SQL | Hard | 2026-12-10 |
 | [Mutual Channel Connections](./practice/sql/mutual-channel-connections) | SQL | Medium | 2026-12-10 |
 | [Quantile Calculator](./practice/python/quantile-calculator) | Python | Hard | 2026-12-09 |
