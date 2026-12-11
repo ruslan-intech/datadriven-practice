@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Well Read](./practice/python/well-read) | Python | Hard | 2026-12-11 |
 | [Spending by Account Status](./practice/spark/spending-by-account-status) | Spark | Medium | 2026-12-11 |
 | [Spending by Account Status](./practice/sql/spending-by-account-status) | SQL | Medium | 2026-12-11 |
 | [Top Percentile Spenders](./practice/sql/top-percentile-spenders) | SQL | Hard | 2026-12-10 |
