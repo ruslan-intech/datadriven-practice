@@ -2,7 +2,7 @@
 
 *Not every gambler bets the same - some wager far more than others.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_high_rollers)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_high_rollers)
 
 ## How it went
 
