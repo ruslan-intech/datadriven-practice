@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 |---|---|---|---|
 | [The Spaces Between](./practice/python/the-spaces-between) | Python | Hard | 2026-12-13 |
 | [Server With Most Errors](./practice/spark/server-with-most-errors) | Spark | Medium | 2026-12-13 |
-| [Server With Most Errors](./practice/sql/server-with-most-errors) | SQL | Medium | 2026-12-13 |
+| [Server With Most Errors](./practice/sql/server-with-most-errors) | SQL | Easy | 2026-12-13 |
 | [Yesterday's Crown](./practice/sql/yesterday-s-crown) | SQL | Hard | 2026-12-12 |
 | [The Velvet Rope](./practice/python/the-velvet-rope) | Python | Medium | 2026-12-12 |
 | [Symmetric Reply Network](./practice/sql/symmetric-reply-network) | SQL | Hard | 2026-12-12 |
