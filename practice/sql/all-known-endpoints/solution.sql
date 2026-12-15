@@ -1,7 +1,7 @@
 SELECT
-  ARRAY_JOIN(SLICE(SPLIT(TRIM(endpoint), '/'), 1, 4), '/') AS endpoint
+  SUBSTRING_INDEX(TRIM(endpoint), '/', 4) AS endpoint
 FROM api_calls
   UNION
 SELECT
-  ARRAY_JOIN(SLICE(SPLIT(TRIM(endpoint), '/'), 1, 4), '/')
+  SUBSTRING_INDEX(TRIM(endpoint), '/', 4)
 FROM rate_limits
