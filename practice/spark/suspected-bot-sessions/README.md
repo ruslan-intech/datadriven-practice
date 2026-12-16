@@ -13,7 +13,7 @@
 | Accepted | on the first submission |
 | Time | 7 min |
 | Hints | none |
-| Query complexity | O(n), the optimum is O(n log n) |
+| Query complexity | O(n), optimal |
 | Concepts | Query Basics, Filtering |
 
 The accepted solution is in [`solution.py`](./solution.py).
