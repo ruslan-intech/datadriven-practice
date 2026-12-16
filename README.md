@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Most Active Chat Users](./practice/spark/most-active-chat-users) | Spark | Medium | 2026-12-16 |
 | [Most Active Chat Users](./practice/sql/most-active-chat-users) | SQL | Medium | 2026-12-16 |
 | [Prefix Based Word Replacement](./practice/python/prefix-based-word-replacement) | Python | Medium | 2026-12-16 |
 | [All Known Endpoints](./practice/spark/all-known-endpoints) | Spark | Hard | 2026-12-15 |
