@@ -5,7 +5,7 @@ WITH cte AS (
     LEN(TRIM(message)) AS message_length,
     AVG(LEN(TRIM(message))) OVER() AS avg_message_length
   FROM repo_commits
-  WHERE message != ''
+  WHERE COALESCE(message, '') != ''
 )
 SELECT
     author,	
