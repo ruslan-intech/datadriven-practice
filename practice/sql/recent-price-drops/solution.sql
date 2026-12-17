@@ -19,4 +19,4 @@ SELECT
   product_id,
   product_name
 FROM cte
-WHERE date_diff('day', transaction_date, MAX_DATE) < 7
+WHERE date_diff('day', transaction_date, MAX_DATE) <= 7
