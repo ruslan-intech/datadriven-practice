@@ -13,7 +13,7 @@
 | Accepted | on the first submission |
 | Time | 46 min |
 | Hints | none |
-| Query complexity | O(n), the optimum is O(n log n) |
+| Query complexity | O(n log n), optimal |
 | Concepts | Date vs Timestamp, Inner Joins, Query Basics, Self-Join, Set Combination, Filtering |
 
 The accepted solution is in [`solution.py`](./solution.py).
