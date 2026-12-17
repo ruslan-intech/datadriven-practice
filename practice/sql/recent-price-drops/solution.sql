@@ -1,22 +1,22 @@
-with cte as (
-  select 
-    p.product_id, 
-    p.product_name,
+WITH cte AS (
+  SELECT 
+    P.product_id,
+    P.product_name,
+    CURRENT_DATE as MAX_DATE,
     transaction_date,
-    max(transaction_date) over() as max_transaction_date,
-    in_stock
-  from transactions t
-  join products p
-  on p.product_id = t.product_id
+    p.in_stock
+  FROM products P
+  JOIN transactions T
+  ON T.product_id = P.product_id
 )
-select
-  product_id, 
-  product_name  
-from products
-where in_stock = True
-union
-select
-  product_id, 
-  product_name  
-from cte
-where date_diff('day', transaction_date, max_transaction_date) < 6
+SELECT 
+  product_id,
+  product_name
+FROM products
+WHERE in_stock = true
+  UNION
+SELECT 
+  product_id,
+  product_name
+FROM cte
+WHERE date_diff('day', transaction_date, MAX_DATE) < 7
