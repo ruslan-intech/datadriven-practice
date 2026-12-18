@@ -17,7 +17,7 @@ def top_bettors(bets: list[dict], threshold: float) -> list[str]:
   int_rank = floor(rank)
   fract_rank = rank - int_rank
   
-  if int_rank == n - 1:
+  if int_rank >= n - 1:
     return []
   
   quantile = (
