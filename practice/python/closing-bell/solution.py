@@ -1,3 +1,7 @@
 def portfolio_profit_calculator(prices: dict[str, float], purchases: list[list]):
-  latest_price = prices[max(prices)]
-  return sum(qty * (latest_price - prices[date]) for date, qty in purchases)
+  final_price = list(prices.values())[-1]
+  income = 0
+  for dat, price in purchases:
+    income += ((final_price - prices[dat]) * price)
+  
+  return income 
