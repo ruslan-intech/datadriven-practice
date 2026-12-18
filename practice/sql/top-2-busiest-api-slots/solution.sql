@@ -1,31 +1,21 @@
-WITH hrs AS (
-  SELECT
+WITH err AS (
+  SELECT 
     status,
-    HOUR(call_time) AS hours
+    HOUR(call_time) AS hr
   FROM api_calls
-  WHERE 1=1
-    AND COALESCE(err_msg, '') != ''
-),
-common_count AS (
-SELECT 
-  status,
-  CASE WHEN hours < 12 THEN 'Morning'
-       WHEN hours BETWEEN 12 AND 15 THEN 'Early Afternoon'
-       ELSE 'Late Afternoon'
-   END AS time_segment,
-   COUNT(*) AS call_count
-FROM hrs
-GROUP BY 
-  status,
-  CASE WHEN hours < 12 THEN 'Morning'
-       WHEN hours BETWEEN 12 AND 15 THEN 'Early Afternoon'
-       ELSE 'Late Afternoon'
-   END
+  WHERE COALESCE(err_msg, '') != ''
 )
 SELECT 
-  status,	
-  time_segment,
-  call_count
-FROM common_count
-QUALIFY DENSE_RANK() OVER(ORDER BY call_count DESC) <= 3
-ORDER BY call_count DESC;
+  status,
+  CASE WHEN hr < 12 THEN 'Morning'
+       WHEN hr BETWEEN 12 AND 15 THEN 'Early Afternoon'
+       ELSE 'Late Afternoon'
+  END AS time_segment,
+  COUNT(*) AS call_count,
+  COUNT(*) * 1.0 / CASE WHEN hr < 12 THEN 12
+         WHEN hr BETWEEN 12 AND 15 THEN 4
+         ELSE 8
+        END AS failures_per_hour
+FROM err
+GROUP BY STATUS, time_segment
+QUALIFY DENSE_RANK() OVER(ORDER BY failures_per_hour DESC) < 5
