@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Weight of the Book](./practice/python/the-weight-of-the-book) | Python | Easy | 2026-12-18 |
 | [The Numbered Chair](./practice/python/the-numbered-chair) | Python | Medium | 2026-12-17 |
 | [Long Messages](./practice/spark/long-messages) | Spark | Hard | 2026-12-17 |
 | [Long Messages](./practice/sql/long-messages) | SQL | Hard | 2026-12-17 |
