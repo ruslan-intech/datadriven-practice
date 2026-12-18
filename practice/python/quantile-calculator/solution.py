@@ -1,14 +1,14 @@
-from math import floor
+import math
 
 def quantile_calculator(data: list[float], percentile: float):
-  data.sort()
-  n = len(data)
+  sorted_data = sorted(data)
+  n = len(sorted_data)
   
-  rank = (n - 1) * percentile / 100
-  int_rank = floor(rank)
-  fract_rank = rank - int_rank
+  pos = percentile / 100 * (n - 1)
+  int_pos = math.floor(pos)
+  fract_pos = pos - int_pos
   
-  if int_rank == n - 1:
-    return data[int_rank]
-  else:
-    return data[int_rank] + fract_rank * (data[int_rank+1] - data[int_rank])
+  if int_pos == (n-1):
+    return sorted_data[int_pos]
+  
+  return sorted_data[int_pos] + fract_pos * (sorted_data[int_pos+1] - sorted_data[int_pos])
