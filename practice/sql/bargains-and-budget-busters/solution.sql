@@ -17,12 +17,9 @@ rn AS (
     SELECT 
         region,
         svc_name,
-        amount,
         ROW_NUMBER() OVER(PARTITION BY region ORDER BY amount DESC) most_expensive,
         ROW_NUMBER() OVER(PARTITION BY region ORDER BY amount) CHEAPEST
     FROM un
-    QUALIFY ROW_NUMBER() OVER(PARTITION BY region ORDER BY amount DESC) = 1
-    OR ROW_NUMBER() OVER(PARTITION BY region ORDER BY amount) = 1
 )
 SELECT
   region,
