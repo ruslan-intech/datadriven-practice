@@ -12,7 +12,7 @@ df_in_stock = (
 df_last_7_days = ( 
     df_transactions
     .join(df_products, "product_id") 
-    .filter(F.date_diff(F.current_date(), F.col("transaction_date")) < 7)
+    .filter(F.date_diff(F.current_date(), F.col("transaction_date")) <= 7)
     .select("product_id", "product_name")
 )
 
