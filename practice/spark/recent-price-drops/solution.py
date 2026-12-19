@@ -5,7 +5,7 @@ df_products = spark.read.table("products")
 
 df_in_stock = ( 
     df_products
-    .filter(F.col("in_stock") == True)
+    .filter(F.col("in_stock"))
     .select("product_id", "product_name")
 )
 
