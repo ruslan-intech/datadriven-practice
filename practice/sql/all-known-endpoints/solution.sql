@@ -1,7 +1,5 @@
-SELECT
-  SUBSTRING_INDEX(TRIM(endpoint), '/', 4) AS endpoint
+SELECT substring_index(TRIM(endpoint), '/', 4) AS endpoint
 FROM api_calls
   UNION
-SELECT
-  SUBSTRING_INDEX(TRIM(endpoint), '/', 4)
+SELECT substring_index(TRIM(endpoint), '/', 4)
 FROM rate_limits
