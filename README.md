@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Quid Pro Quo](./practice/spark/quid-pro-quo) | Spark | Medium | 2026-12-20 |
 | [Vital Signs](./practice/python/vital-signs) | Python | Hard | 2026-12-20 |
 | [Quid Pro Quo](./practice/sql/quid-pro-quo) | SQL | Medium | 2026-12-20 |
 | [Across the Aisles](./practice/spark/across-the-aisles) | Spark | Hard | 2026-12-19 |
