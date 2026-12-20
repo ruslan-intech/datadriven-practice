@@ -1,15 +1,15 @@
+from pyspark.sql import functions as F
+
 df_api_calls = (
-  spark.read.table("api_calls")
-  .select(F.substring_index(F.trim("endpoint"), '/', 4).alias("endpoint"))
+    spark.read.table("api_calls")
+    .withColumn("endpoint", F.substring_index(F.trim("endpoint"), "/", 4))
+    .select("endpoint")
 )
 
 df_rate_limits = (
-  spark.read.table("rate_limits")
-  .select(F.substring_index(F.trim("endpoint"), '/', 4).alias("endpoint"))
+    spark.read.table("rate_limits")
+    .withColumn("endpoint", F.substring_index(F.trim("endpoint"), "/", 4))
+    .select("endpoint")
 )
 
-df_out = (
-  df_api_calls
-  .union(df_rate_limits)
-  .distinct()
-)
+df_api_calls.union(df_rate_limits).distinct()
