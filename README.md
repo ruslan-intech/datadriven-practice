@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Sent From Elsewhere](./practice/sql/sent-from-elsewhere) | SQL | Easy | 2026-12-21 |
 | [Past the Threshold](./practice/spark/past-the-threshold) | Spark | Easy | 2026-12-20 |
 | [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Easy | 2026-12-20 |
 | [Quid Pro Quo](./practice/spark/quid-pro-quo) | Spark | Easy | 2026-12-20 |
