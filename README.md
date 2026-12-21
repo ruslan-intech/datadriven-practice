@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 |---|---|---|---|
 | [Past the Threshold](./practice/spark/past-the-threshold) | Spark | Easy | 2026-12-20 |
 | [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Easy | 2026-12-20 |
-| [Quid Pro Quo](./practice/spark/quid-pro-quo) | Spark | Medium | 2026-12-20 |
+| [Quid Pro Quo](./practice/spark/quid-pro-quo) | Spark | Easy | 2026-12-20 |
 | [Vital Signs](./practice/python/vital-signs) | Python | Easy | 2026-12-20 |
 | [Quid Pro Quo](./practice/sql/quid-pro-quo) | SQL | Easy | 2026-12-20 |
 | [Across the Aisles](./practice/spark/across-the-aisles) | Spark | Hard | 2026-12-19 |
