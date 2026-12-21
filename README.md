@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Sent From Elsewhere](./practice/spark/sent-from-elsewhere) | Spark | Easy | 2026-12-21 |
 | [The Clearance Shelf](./practice/python/the-clearance-shelf) | Python | Medium | 2026-12-21 |
 | [Sent From Elsewhere](./practice/sql/sent-from-elsewhere) | SQL | Easy | 2026-12-21 |
 | [Past the Threshold](./practice/spark/past-the-threshold) | Spark | Easy | 2026-12-20 |
