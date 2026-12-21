@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Metric Range Per Group](./practice/spark/metric-range-per-group) | Spark | Easy | 2026-12-21 |
 | [Metric Range Per Group](./practice/sql/metric-range-per-group) | SQL | Easy | 2026-12-21 |
 | [Transaction Source Features](./practice/spark/transaction-source-features) | Spark | Medium | 2026-12-21 |
 | [Transaction Source Features](./practice/sql/transaction-source-features) | SQL | Medium | 2026-12-21 |
