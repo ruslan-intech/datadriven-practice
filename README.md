@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Under Their Wing](./practice/spark/under-their-wing) | Spark | Hard | 2026-12-22 |
 | [Repository Commit Ranking](./practice/spark/repository-commit-ranking) | Spark | Easy | 2026-12-22 |
 | [Repository Commit Ranking](./practice/sql/repository-commit-ranking) | SQL | Easy | 2026-12-22 |
 | [Under Their Wing](./practice/sql/under-their-wing) | SQL | Hard | 2026-12-22 |
