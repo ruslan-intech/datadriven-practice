@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [High-Output Creators](./practice/spark/high-output-creators) | Spark | Medium | 2026-12-22 |
 | [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-12-22 |
 | [Under Their Wing](./practice/spark/under-their-wing) | Spark | Hard | 2026-12-22 |
 | [Repository Commit Ranking](./practice/spark/repository-commit-ranking) | Spark | Easy | 2026-12-22 |
