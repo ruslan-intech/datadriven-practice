@@ -1,6 +1,6 @@
 SELECT
   manager_id,
-  AVG(total_amount / quantity) AS avg_payment_per_item
+  SUM(t.total_amount) / SUM(t.quantity) AS avg_payment_per_item
 FROM employees e
 JOIN transactions t 
 ON t.user_id = e.user_id
