@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Spending Velocity](./practice/spark/spending-velocity) | Spark | Medium | 2026-12-23 |
+| [Money in Motion](./practice/spark/money-in-motion) | Spark | Medium | 2026-12-23 |
 | [Money in Motion](./practice/sql/money-in-motion) | SQL | Medium | 2026-12-23 |
 | [The Highest Draw](./practice/python/the-highest-draw) | Python | Medium | 2026-12-23 |
 | [Many Receipts, Few Faces](./practice/spark/many-receipts-few-faces) | Spark | Easy | 2026-12-23 |
