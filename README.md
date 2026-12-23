@@ -158,7 +158,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Point of Entry](./practice/sql/point-of-entry) | SQL | Hard | 2026-11-10 |
 | [The Log Pulse](./practice/python/the-log-pulse) | Python | Hard | 2026-11-09 |
 | [The Word Families](./practice/python/the-word-families) | Python | Hard | 2026-11-09 |
-| [Second Purchase](./practice/spark/second-purchase) | Spark | Medium | 2026-11-09 |
+| [The Second Time Around](./practice/spark/the-second-time-around) | Spark | Medium | 2026-11-09 |
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-11-09 |
 | [Open Wounds](./practice/spark/open-wounds) | Spark | Hard | 2026-11-08 |
 | [Open Wounds](./practice/sql/open-wounds) | SQL | Hard | 2026-11-08 |
