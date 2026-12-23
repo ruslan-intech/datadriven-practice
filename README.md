@@ -44,7 +44,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Most Active Chat Users](./practice/sql/most-active-chat-users) | SQL | Medium | 2026-12-16 |
 | [Prefix Based Word Replacement](./practice/python/prefix-based-word-replacement) | Python | Medium | 2026-12-16 |
 | [All Known Endpoints](./practice/spark/all-known-endpoints) | Spark | Hard | 2026-12-15 |
-| [All Known Endpoints](./practice/sql/all-known-endpoints) | SQL | Hard | 2026-12-15 |
+| [Familiar Strangers](./practice/sql/familiar-strangers) | SQL | Hard | 2026-12-15 |
 | [Give It a Minute](./practice/spark/give-it-a-minute) | Spark | Hard | 2026-12-15 |
 | [Give It a Minute](./practice/sql/give-it-a-minute) | SQL | Hard | 2026-12-15 |
 | [Top Average By Region](./practice/spark/top-average-by-region) | Spark | Easy | 2026-12-15 |
