@@ -14,7 +14,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Many Receipts, Few Faces](./practice/spark/many-receipts-few-faces) | Spark | Easy | 2026-12-23 |
 | [Many Receipts, Few Faces](./practice/sql/many-receipts-few-faces) | SQL | Easy | 2026-12-23 |
 | [High-Output Creators](./practice/spark/high-output-creators) | Spark | Medium | 2026-12-22 |
-| [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-12-22 |
+| [Sixty Minutes of Fame](./practice/sql/sixty-minutes-of-fame) | SQL | Medium | 2026-12-22 |
 | [Under Their Wing](./practice/spark/under-their-wing) | Spark | Hard | 2026-12-22 |
 | [Where the Code Piles Up](./practice/spark/where-the-code-piles-up) | Spark | Easy | 2026-12-22 |
 | [Where the Code Piles Up](./practice/sql/where-the-code-piles-up) | SQL | Easy | 2026-12-22 |
