@@ -106,7 +106,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-11-27 |
 | [The Trapped Pool](./practice/python/the-trapped-pool) | Python | Medium | 2026-11-27 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-11-26 |
-| [Dictionary Key Intersection](./practice/python/dictionary-key-intersection) | Python | Easy | 2026-11-26 |
+| [Common Ground](./practice/python/common-ground) | Python | Easy | 2026-11-26 |
 | [Where the Data Breaks](./practice/sql/where-the-data-breaks) | SQL | Medium | 2026-11-26 |
 | [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-11-25 |
 | [The Lion's Share](./practice/spark/the-lion-s-share) | Spark | Medium | 2026-11-25 |
