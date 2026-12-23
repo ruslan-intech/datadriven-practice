@@ -54,7 +54,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Room to Run](./practice/sql/room-to-run) | SQL | Medium | 2026-12-14 |
 | [The Repeat Review](./practice/python/the-repeat-review) | Python | Hard | 2026-12-14 |
 | [The Spaces Between](./practice/python/the-spaces-between) | Python | Hard | 2026-12-13 |
-| [Server With Most Errors](./practice/spark/server-with-most-errors) | Spark | Easy | 2026-12-13 |
+| [Trouble in the Fleet](./practice/spark/trouble-in-the-fleet) | Spark | Easy | 2026-12-13 |
 | [Trouble in the Fleet](./practice/sql/trouble-in-the-fleet) | SQL | Easy | 2026-12-13 |
 | [Yesterday's Crown](./practice/sql/yesterday-s-crown) | SQL | Hard | 2026-12-12 |
 | [The Velvet Rope](./practice/python/the-velvet-rope) | Python | Medium | 2026-12-12 |
