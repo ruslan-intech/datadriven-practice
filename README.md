@@ -209,7 +209,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Above the Title](./practice/python/above-the-title) | Python | Hard | 2026-10-04 |
 | [The Ones Nobody Calls](./practice/sql/the-ones-nobody-calls) | SQL | Hard | 2026-10-04 |
 | [The Merge Counter](./practice/sql/the-merge-counter) | SQL | Hard | 2026-10-04 |
-| [The Tree Measurer](./practice/python/the-tree-measurer) | Python | Medium | 2026-10-03 |
+| [Reasonable Doubt](./practice/python/reasonable-doubt) | Python | Medium | 2026-10-03 |
 | [Non-Bot Acknowledged Alerts](./practice/sql/non-bot-acknowledged-alerts) | SQL | Medium | 2026-10-03 |
 | [Verbose by Design](./practice/sql/verbose-by-design) | SQL | Hard | 2026-10-03 |
 | [Greeting Formatter Class](./practice/python/greeting-formatter-class) | Python | Medium | 2026-10-02 |
