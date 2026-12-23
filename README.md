@@ -23,7 +23,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Miles Between Desks](./practice/sql/miles-between-desks) | SQL | Easy | 2026-12-21 |
 | [The Missing Middle](./practice/spark/the-missing-middle) | Spark | Medium | 2026-12-21 |
 | [The Missing Middle](./practice/sql/the-missing-middle) | SQL | Medium | 2026-12-21 |
-| [Sent From Elsewhere](./practice/spark/sent-from-elsewhere) | Spark | Easy | 2026-12-21 |
+| [Just Looking](./practice/spark/just-looking) | Spark | Easy | 2026-12-21 |
 | [The Clearance Shelf](./practice/python/the-clearance-shelf) | Python | Medium | 2026-12-21 |
 | [Just Looking](./practice/sql/just-looking) | SQL | Easy | 2026-12-21 |
 | [Past the Threshold](./practice/spark/past-the-threshold) | Spark | Easy | 2026-12-20 |
