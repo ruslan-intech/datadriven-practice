@@ -216,7 +216,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [The Exception Handler](./practice/python/the-exception-handler) | Python | Hard | 2026-10-01 |
 | [Mobile vs Desktop Session Duration](./practice/sql/mobile-vs-desktop-session-duration) | SQL | Hard | 2026-10-01 |
 | [Suspected Bot Sessions](./practice/spark/suspected-bot-sessions) | Spark | Medium | 2026-10-01 |
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-10-01 |
+| [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-10-01 |
 | [The Ones Who Finish](./practice/sql/the-ones-who-finish) | SQL | Hard | 2026-09-30 |
 | [Name Recognition](./practice/spark/name-recognition) | Spark | Medium | 2026-09-30 |
 | [Name Recognition](./practice/sql/name-recognition) | SQL | Medium | 2026-09-30 |
