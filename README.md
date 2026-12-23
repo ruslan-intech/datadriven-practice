@@ -144,7 +144,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [The Extremes](./practice/spark/the-extremes) | Spark | Medium | 2026-11-16 |
 | [The Extremes](./practice/sql/the-extremes) | SQL | Medium | 2026-11-16 |
 | [The Zigzag Encoder](./practice/python/the-zigzag-encoder) | Python | Medium | 2026-11-15 |
-| [Median Failure Rate by Table](./practice/spark/median-failure-rate-by-table) | Spark | Hard | 2026-11-15 |
+| [Dirty Tables](./practice/spark/dirty-tables) | Spark | Hard | 2026-11-15 |
 | [Dirty Tables](./practice/sql/dirty-tables) | SQL | Hard | 2026-11-15 |
 | [The Original Keeper](./practice/python/the-original-keeper) | Python | Easy | 2026-11-14 |
 | [Follow the Money](./practice/spark/follow-the-money) | Spark | Easy | 2026-11-14 |
