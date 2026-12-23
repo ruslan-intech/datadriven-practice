@@ -22,7 +22,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Metric Range Per Group](./practice/spark/metric-range-per-group) | Spark | Easy | 2026-12-21 |
 | [Metric Range Per Group](./practice/sql/metric-range-per-group) | SQL | Easy | 2026-12-21 |
 | [Transaction Source Features](./practice/spark/transaction-source-features) | Spark | Medium | 2026-12-21 |
-| [Transaction Source Features](./practice/sql/transaction-source-features) | SQL | Medium | 2026-12-21 |
+| [The Missing Middle](./practice/sql/the-missing-middle) | SQL | Medium | 2026-12-21 |
 | [Sent From Elsewhere](./practice/spark/sent-from-elsewhere) | Spark | Easy | 2026-12-21 |
 | [The Clearance Shelf](./practice/python/the-clearance-shelf) | Python | Medium | 2026-12-21 |
 | [Sent From Elsewhere](./practice/sql/sent-from-elsewhere) | SQL | Easy | 2026-12-21 |
