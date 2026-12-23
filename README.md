@@ -41,7 +41,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Campaign Revenue Totals](./practice/spark/campaign-revenue-totals) | Spark | Easy | 2026-12-17 |
 | [Campaign Revenue Totals](./practice/sql/campaign-revenue-totals) | SQL | Easy | 2026-12-17 |
 | [Most Active Chat Users](./practice/spark/most-active-chat-users) | Spark | Medium | 2026-12-16 |
-| [Most Active Chat Users](./practice/sql/most-active-chat-users) | SQL | Medium | 2026-12-16 |
+| [Talking Back](./practice/sql/talking-back) | SQL | Medium | 2026-12-16 |
 | [Prefix Based Word Replacement](./practice/python/prefix-based-word-replacement) | Python | Medium | 2026-12-16 |
 | [Familiar Strangers](./practice/spark/familiar-strangers) | Spark | Hard | 2026-12-15 |
 | [Familiar Strangers](./practice/sql/familiar-strangers) | SQL | Hard | 2026-12-15 |
