@@ -77,7 +77,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [The High Rollers](./practice/python/the-high-rollers) | Python | Hard | 2026-12-06 |
 | [Once and Only Once](./practice/sql/once-and-only-once) | SQL | Medium | 2026-12-06 |
 | [Flag Check](./practice/spark/flag-check) | Spark | Easy | 2026-12-05 |
-| [The Value Sorter](./practice/python/the-value-sorter) | Python | Medium | 2026-12-05 |
+| [Know Your Place](./practice/python/know-your-place) | Python | Medium | 2026-12-05 |
 | [Flag Check](./practice/sql/flag-check) | SQL | Easy | 2026-12-05 |
 | [Window Shopping](./practice/spark/window-shopping) | Spark | Hard | 2026-12-04 |
 | [The Flat Mapper](./practice/python/the-flat-mapper) | Python | Easy | 2026-12-04 |
