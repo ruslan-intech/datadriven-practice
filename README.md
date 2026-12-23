@@ -64,7 +64,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Well Read](./practice/python/well-read) | Python | Hard | 2026-12-11 |
 | [Friends in Low Standing](./practice/spark/friends-in-low-standing) | Spark | Medium | 2026-12-11 |
 | [Friends in Low Standing](./practice/sql/friends-in-low-standing) | SQL | Medium | 2026-12-11 |
-| [Top Percentile Spenders](./practice/sql/top-percentile-spenders) | SQL | Hard | 2026-12-10 |
+| [The Price of Loyalty](./practice/sql/the-price-of-loyalty) | SQL | Hard | 2026-12-10 |
 | [Mutual Channel Connections](./practice/sql/mutual-channel-connections) | SQL | Medium | 2026-12-10 |
 | [Quantile Calculator](./practice/python/quantile-calculator) | Python | Hard | 2026-12-09 |
 | [Proof of Presence](./practice/spark/proof-of-presence) | Spark | Hard | 2026-12-09 |
