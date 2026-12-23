@@ -17,7 +17,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-12-22 |
 | [Under Their Wing](./practice/spark/under-their-wing) | Spark | Hard | 2026-12-22 |
 | [Repository Commit Ranking](./practice/spark/repository-commit-ranking) | Spark | Easy | 2026-12-22 |
-| [Repository Commit Ranking](./practice/sql/repository-commit-ranking) | SQL | Easy | 2026-12-22 |
+| [Where the Code Piles Up](./practice/sql/where-the-code-piles-up) | SQL | Easy | 2026-12-22 |
 | [Under Their Wing](./practice/sql/under-their-wing) | SQL | Hard | 2026-12-22 |
 | [Miles Between Desks](./practice/spark/miles-between-desks) | Spark | Easy | 2026-12-21 |
 | [Miles Between Desks](./practice/sql/miles-between-desks) | SQL | Easy | 2026-12-21 |
