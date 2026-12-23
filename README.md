@@ -84,7 +84,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Window Shopping](./practice/sql/window-shopping) | SQL | Hard | 2026-12-04 |
 | [Against the Grain](./practice/python/against-the-grain) | Python | Medium | 2026-12-03 |
 | [Below the Line](./practice/spark/below-the-line) | Spark | Easy | 2026-12-03 |
-| [The Field Counter](./practice/python/the-field-counter) | Python | Easy | 2026-12-03 |
+| [Strangers at the Door](./practice/python/strangers-at-the-door) | Python | Easy | 2026-12-03 |
 | [Who Comes Early](./practice/spark/who-comes-early) | Spark | Hard | 2026-12-02 |
 | [The Disputed Fare](./practice/python/the-disputed-fare) | Python | Medium | 2026-12-02 |
 | [Who Comes Early](./practice/sql/who-comes-early) | SQL | Hard | 2026-12-02 |
