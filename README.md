@@ -176,7 +176,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [The Page Turner](./practice/python/the-page-turner) | Python | Medium | 2026-11-05 |
 | [The Relentless Searchers](./practice/spark/the-relentless-searchers) | Spark | Hard | 2026-11-04 |
 | [The Relentless Searchers](./practice/sql/the-relentless-searchers) | SQL | Hard | 2026-11-04 |
-| [The Tag Order](./practice/sql/the-tag-order) | SQL | Medium | 2026-11-04 |
+| [Rough Landings](./practice/sql/rough-landings) | SQL | Medium | 2026-11-04 |
 | [The Long Way Around](./practice/python/the-long-way-around) | Python | Medium | 2026-11-04 |
 | [The Lazy Unpacker](./practice/python/the-lazy-unpacker) | Python | Medium | 2026-11-03 |
 | [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-11-03 |
