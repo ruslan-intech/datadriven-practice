@@ -103,7 +103,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-11-26 |
 | [Dictionary Key Intersection](./practice/python/dictionary-key-intersection) | Python | Easy | 2026-11-26 |
 | [Where the Data Breaks](./practice/sql/where-the-data-breaks) | SQL | Medium | 2026-11-26 |
-| [7-Check Rolling Average](./practice/sql/7-check-rolling-average) | SQL | Medium | 2026-11-25 |
+| [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-11-25 |
 | [The Lion's Share](./practice/spark/the-lion-s-share) | Spark | Medium | 2026-11-25 |
 | [The Lion's Share](./practice/sql/the-lion-s-share) | SQL | Medium | 2026-11-25 |
 | [The Chunked Reader](./practice/python/the-chunked-reader) | Python | Medium | 2026-11-25 |
