@@ -181,7 +181,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [The Lazy Unpacker](./practice/python/the-lazy-unpacker) | Python | Medium | 2026-11-03 |
 | [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-11-03 |
 | [Three Peaks](./practice/sql/three-peaks) | SQL | Hard | 2026-11-03 |
-| [Repeat Purchase Window](./practice/sql/repeat-purchase-window) | SQL | Medium | 2026-11-03 |
+| [When Regulars Go Quiet](./practice/sql/when-regulars-go-quiet) | SQL | Medium | 2026-11-03 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-11-03 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-11-03 |
 | [Back So Soon](./practice/sql/back-so-soon) | SQL | Hard | 2026-11-02 |
