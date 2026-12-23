@@ -116,7 +116,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Closing Bell](./practice/python/closing-bell) | Python | Easy | 2026-11-24 |
 | [Biggest Deployment Decline](./practice/sql/biggest-deployment-decline) | SQL | Medium | 2026-11-24 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-11-23 |
-| [Top Product Categories](./practice/spark/top-product-categories) | Spark | Easy | 2026-11-23 |
+| [The Front Window](./practice/spark/the-front-window) | Spark | Easy | 2026-11-23 |
 | [The Front Window](./practice/sql/the-front-window) | SQL | Easy | 2026-11-23 |
 | [Q by Q](./practice/spark/q-by-q) | Spark | Medium | 2026-11-22 |
 | [Top-Heavy](./practice/python/top-heavy) | Python | Easy | 2026-11-22 |
