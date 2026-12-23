@@ -177,7 +177,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Normalization Tradeoffs in Practice](./practice/sql/normalization-tradeoffs-in-practice) | SQL | Easy | 2026-11-03 |
 | [Three Peaks](./practice/sql/three-peaks) | SQL | Hard | 2026-11-03 |
 | [Repeat Purchase Window](./practice/sql/repeat-purchase-window) | SQL | Medium | 2026-11-03 |
-| [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-11-03 |
+| [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-11-03 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-11-03 |
 | [Back So Soon](./practice/sql/back-so-soon) | SQL | Hard | 2026-11-02 |
 | [Below the Line](./practice/sql/below-the-line) | SQL | Easy | 2026-11-02 |
