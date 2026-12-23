@@ -97,7 +97,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Error Severity Buckets](./practice/sql/error-severity-buckets) | SQL | Hard | 2026-11-28 |
 | [Only Here](./practice/spark/only-here) | Spark | Hard | 2026-11-27 |
 | [Only Here](./practice/sql/only-here) | SQL | Hard | 2026-11-27 |
-| [Cloud Cost Trend Analysis](./practice/spark/cloud-cost-trend-analysis) | Spark | Medium | 2026-11-27 |
+| [Shifting Clouds](./practice/spark/shifting-clouds) | Spark | Medium | 2026-11-27 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-11-27 |
 | [The Trapped Pool](./practice/python/the-trapped-pool) | Python | Medium | 2026-11-27 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-11-26 |
