@@ -38,7 +38,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Beyond the Podium](./practice/python/beyond-the-podium) | Python | Medium | 2026-12-17 |
 | [Saying Too Much](./practice/spark/saying-too-much) | Spark | Hard | 2026-12-17 |
 | [Saying Too Much](./practice/sql/saying-too-much) | SQL | Hard | 2026-12-17 |
-| [Campaign Revenue Totals](./practice/spark/campaign-revenue-totals) | Spark | Easy | 2026-12-17 |
+| [The Price of Attention](./practice/spark/the-price-of-attention) | Spark | Easy | 2026-12-17 |
 | [The Price of Attention](./practice/sql/the-price-of-attention) | SQL | Easy | 2026-12-17 |
 | [Talking Back](./practice/spark/talking-back) | Spark | Medium | 2026-12-16 |
 | [Talking Back](./practice/sql/talking-back) | SQL | Medium | 2026-12-16 |
