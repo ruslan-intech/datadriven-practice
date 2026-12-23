@@ -131,7 +131,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Three of a Kind](./practice/sql/three-of-a-kind) | SQL | Medium | 2026-11-20 |
 | [First Name Basis](./practice/spark/first-name-basis) | Spark | Medium | 2026-11-19 |
 | [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-11-19 |
-| [Days with More Edited Than Unedited Messages](./practice/spark/days-with-more-edited-than-unedited-messages) | Spark | Medium | 2026-11-19 |
+| [Second Thoughts](./practice/spark/second-thoughts) | Spark | Medium | 2026-11-19 |
 | [The Last Few](./practice/python/the-last-few) | Python | Easy | 2026-11-19 |
 | [Second Thoughts](./practice/sql/second-thoughts) | SQL | Medium | 2026-11-19 |
 | [Back for More](./practice/spark/back-for-more) | Spark | Easy | 2026-11-18 |
