@@ -1,8 +1,8 @@
-# Carry the One
+# Neighborly Debts
 
-*In grade-school subtraction you scribble a mark each time you borrow. Recover those marks.*
+*Next door had to borrow too*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/carry_the_one)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/neighborly_debts)
 
 ## How it went
 
