@@ -170,7 +170,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [The Holiday Top Shelf](./practice/spark/the-holiday-top-shelf) | Spark | Hard | 2026-11-08 |
 | [The Holiday Top Shelf](./practice/sql/the-holiday-top-shelf) | SQL | Hard | 2026-11-08 |
 | [No Quiet Nights](./practice/python/no-quiet-nights) | Python | Medium | 2026-11-07 |
-| [Peak Spending Month](./practice/spark/peak-spending-month) | Spark | Easy | 2026-11-07 |
+| [Heavy Weather](./practice/spark/heavy-weather) | Spark | Easy | 2026-11-07 |
 | [Heavy Weather](./practice/sql/heavy-weather) | SQL | Easy | 2026-11-07 |
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-11-05 |
 | [The Page Turner](./practice/python/the-page-turner) | Python | Medium | 2026-11-05 |
