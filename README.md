@@ -178,7 +178,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [The Relentless Searchers](./practice/sql/the-relentless-searchers) | SQL | Hard | 2026-11-04 |
 | [Rough Landings](./practice/sql/rough-landings) | SQL | Medium | 2026-11-04 |
 | [The Long Way Around](./practice/python/the-long-way-around) | Python | Medium | 2026-11-04 |
-| [The Lazy Unpacker](./practice/python/the-lazy-unpacker) | Python | Medium | 2026-11-03 |
+| [Under All That Wrapping](./practice/python/under-all-that-wrapping) | Python | Medium | 2026-11-03 |
 | [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-11-03 |
 | [Three Peaks](./practice/sql/three-peaks) | SQL | Hard | 2026-11-03 |
 | [When Regulars Go Quiet](./practice/sql/when-regulars-go-quiet) | SQL | Medium | 2026-11-03 |
