@@ -90,7 +90,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-11-30 |
 | [Ad Revenue by Age Bucket](./practice/spark/ad-revenue-by-age-bucket) | Spark | Easy | 2026-11-30 |
 | [Read Both Ways](./practice/python/read-both-ways) | Python | Medium | 2026-11-30 |
-| [Ad Revenue by Age Bucket](./practice/sql/ad-revenue-by-age-bucket) | SQL | Easy | 2026-11-30 |
+| [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-11-30 |
 | [Fresh Trouble](./practice/spark/fresh-trouble) | Spark | Medium | 2026-11-29 |
 | [Fresh Trouble](./practice/sql/fresh-trouble) | SQL | Medium | 2026-11-29 |
 | [The First Door](./practice/spark/the-first-door) | Spark | Medium | 2026-11-29 |
