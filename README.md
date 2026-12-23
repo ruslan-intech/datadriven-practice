@@ -210,7 +210,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [The Ones Nobody Calls](./practice/sql/the-ones-nobody-calls) | SQL | Hard | 2026-10-04 |
 | [The Merge Counter](./practice/sql/the-merge-counter) | SQL | Hard | 2026-10-04 |
 | [Reasonable Doubt](./practice/python/reasonable-doubt) | Python | Medium | 2026-10-03 |
-| [Non-Bot Acknowledged Alerts](./practice/sql/non-bot-acknowledged-alerts) | SQL | Medium | 2026-10-03 |
+| [When the Alarm Sounds](./practice/sql/when-the-alarm-sounds) | SQL | Medium | 2026-10-03 |
 | [Verbose by Design](./practice/sql/verbose-by-design) | SQL | Hard | 2026-10-03 |
 | [Small Ones First](./practice/python/small-ones-first) | Python | Medium | 2026-10-02 |
 | [Phantom Engineers](./practice/sql/phantom-engineers) | SQL | Easy | 2026-10-02 |
