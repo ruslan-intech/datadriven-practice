@@ -48,7 +48,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Give It a Minute](./practice/spark/give-it-a-minute) | Spark | Hard | 2026-12-15 |
 | [Give It a Minute](./practice/sql/give-it-a-minute) | SQL | Hard | 2026-12-15 |
 | [Top Average By Region](./practice/spark/top-average-by-region) | Spark | Easy | 2026-12-15 |
-| [Top Average By Region](./practice/sql/top-average-by-region) | SQL | Easy | 2026-12-15 |
+| [The Splurge](./practice/sql/the-splurge) | SQL | Easy | 2026-12-15 |
 | [The Shadow Cleaner](./practice/python/the-shadow-cleaner) | Python | Easy | 2026-12-15 |
 | [Room to Run](./practice/spark/room-to-run) | Spark | Medium | 2026-12-14 |
 | [Room to Run](./practice/sql/room-to-run) | SQL | Medium | 2026-12-14 |
