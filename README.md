@@ -162,7 +162,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Point of Entry](./practice/spark/point-of-entry) | Spark | Hard | 2026-11-10 |
 | [Point of Entry](./practice/sql/point-of-entry) | SQL | Hard | 2026-11-10 |
 | [Signs of Trouble](./practice/python/signs-of-trouble) | Python | Hard | 2026-11-09 |
-| [The Word Families](./practice/python/the-word-families) | Python | Hard | 2026-11-09 |
+| [Family Letters](./practice/python/family-letters) | Python | Hard | 2026-11-09 |
 | [The Second Time Around](./practice/spark/the-second-time-around) | Spark | Medium | 2026-11-09 |
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-11-09 |
 | [Open Wounds](./practice/spark/open-wounds) | Spark | Hard | 2026-11-08 |
