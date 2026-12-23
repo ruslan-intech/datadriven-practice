@@ -198,7 +198,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Barely Standing](./practice/sql/barely-standing) | SQL | Hard | 2026-10-09 |
 | [Big Hello, Big Goodbye](./practice/sql/big-hello-big-goodbye) | SQL | Hard | 2026-10-09 |
 | [First Day of Class](./practice/sql/first-day-of-class) | SQL | Medium | 2026-10-08 |
-| [The Even Checkpoint](./practice/python/the-even-checkpoint) | Python | Easy | 2026-10-08 |
+| [The Last Safe Place](./practice/python/the-last-safe-place) | Python | Easy | 2026-10-08 |
 | [Until Relieved](./practice/sql/until-relieved) | SQL | Hard | 2026-10-08 |
 | [The Throttle Ceiling](./practice/python/the-throttle-ceiling) | Python | Medium | 2026-10-06 |
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-10-06 |
