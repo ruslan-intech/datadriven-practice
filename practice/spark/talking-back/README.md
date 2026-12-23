@@ -1,8 +1,8 @@
-# Most Active Chat Users
+# Talking Back
 
-*The loudest voices on the platform.*
+*The group chat is keeping score*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/most_active_chat_users)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/talking_back)
 
 ## How it went
 
