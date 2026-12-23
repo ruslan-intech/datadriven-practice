@@ -212,7 +212,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Reasonable Doubt](./practice/python/reasonable-doubt) | Python | Medium | 2026-10-03 |
 | [Non-Bot Acknowledged Alerts](./practice/sql/non-bot-acknowledged-alerts) | SQL | Medium | 2026-10-03 |
 | [Verbose by Design](./practice/sql/verbose-by-design) | SQL | Hard | 2026-10-03 |
-| [Greeting Formatter Class](./practice/python/greeting-formatter-class) | Python | Medium | 2026-10-02 |
+| [Small Ones First](./practice/python/small-ones-first) | Python | Medium | 2026-10-02 |
 | [Phantom Engineers](./practice/sql/phantom-engineers) | SQL | Easy | 2026-10-02 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-10-02 |
 | [The Exception Handler](./practice/python/the-exception-handler) | Python | Hard | 2026-10-01 |
