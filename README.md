@@ -114,7 +114,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Small Bites Only](./practice/python/small-bites-only) | Python | Medium | 2026-11-25 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-11-24 |
 | [Closing Bell](./practice/python/closing-bell) | Python | Easy | 2026-11-24 |
-| [Biggest Deployment Decline](./practice/sql/biggest-deployment-decline) | SQL | Medium | 2026-11-24 |
+| [Under Observation](./practice/sql/under-observation) | SQL | Medium | 2026-11-24 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-11-23 |
 | [The Front Window](./practice/spark/the-front-window) | Spark | Easy | 2026-11-23 |
 | [The Front Window](./practice/sql/the-front-window) | SQL | Easy | 2026-11-23 |
