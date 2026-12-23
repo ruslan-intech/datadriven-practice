@@ -189,7 +189,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Tiers of Want](./practice/sql/tiers-of-want) | SQL | Hard | 2026-10-30 |
 | [Single File](./practice/python/single-file) | Python | Medium | 2026-10-30 |
 | [Left On](./practice/sql/left-on) | SQL | Hard | 2026-10-29 |
-| [Platform Speed](./practice/sql/platform-speed) | SQL | Medium | 2026-10-12 |
+| [Screen Time](./practice/sql/screen-time) | SQL | Medium | 2026-10-12 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-10-12 |
 | [The Breaking Hours](./practice/sql/the-breaking-hours) | SQL | Hard | 2026-10-11 |
 | [Versions of the Truth](./practice/sql/versions-of-the-truth) | SQL | Hard | 2026-10-10 |
