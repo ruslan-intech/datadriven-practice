@@ -134,7 +134,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Days with More Edited Than Unedited Messages](./practice/spark/days-with-more-edited-than-unedited-messages) | Spark | Medium | 2026-11-19 |
 | [The Last Few](./practice/python/the-last-few) | Python | Easy | 2026-11-19 |
 | [Days with More Edited Than Unedited Messages](./practice/sql/days-with-more-edited-than-unedited-messages) | SQL | Medium | 2026-11-19 |
-| [Power Users](./practice/spark/power-users) | Spark | Easy | 2026-11-18 |
+| [Back for More](./practice/spark/back-for-more) | Spark | Easy | 2026-11-18 |
 | [What the Card Remembers](./practice/python/what-the-card-remembers) | Python | Hard | 2026-11-18 |
 | [Back for More](./practice/sql/back-for-more) | SQL | Easy | 2026-11-18 |
 | [Where Quality Breaks](./practice/spark/where-quality-breaks) | Spark | Medium | 2026-11-17 |
