@@ -197,7 +197,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Footprints in the Feed](./practice/python/footprints-in-the-feed) | Python | Medium | 2026-10-09 |
 | [Barely Standing](./practice/sql/barely-standing) | SQL | Hard | 2026-10-09 |
 | [Big Hello, Big Goodbye](./practice/sql/big-hello-big-goodbye) | SQL | Hard | 2026-10-09 |
-| [First Time Learners Per Day](./practice/sql/first-time-learners-per-day) | SQL | Medium | 2026-10-08 |
+| [First Day of Class](./practice/sql/first-day-of-class) | SQL | Medium | 2026-10-08 |
 | [The Even Checkpoint](./practice/python/the-even-checkpoint) | Python | Easy | 2026-10-08 |
 | [Until Relieved](./practice/sql/until-relieved) | SQL | Hard | 2026-10-08 |
 | [The Throttle Ceiling](./practice/python/the-throttle-ceiling) | Python | Medium | 2026-10-06 |
