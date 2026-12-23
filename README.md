@@ -157,7 +157,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [The Shortest Route](./practice/python/the-shortest-route) | Python | Hard | 2026-11-12 |
 | [Against the House](./practice/python/against-the-house) | Python | Medium | 2026-11-11 |
 | [The Long Sell](./practice/spark/the-long-sell) | Spark | Medium | 2026-11-10 |
-| [The Grid Pivot](./practice/python/the-grid-pivot) | Python | Easy | 2026-11-10 |
+| [Breaking Ranks](./practice/python/breaking-ranks) | Python | Easy | 2026-11-10 |
 | [The Long Sell](./practice/sql/the-long-sell) | SQL | Medium | 2026-11-10 |
 | [Point of Entry](./practice/spark/point-of-entry) | Spark | Hard | 2026-11-10 |
 | [Point of Entry](./practice/sql/point-of-entry) | SQL | Hard | 2026-11-10 |
