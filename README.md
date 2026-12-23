@@ -127,7 +127,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Two Sides of the Ledger](./practice/spark/two-sides-of-the-ledger) | Spark | Hard | 2026-11-20 |
 | [Two Sides of the Ledger](./practice/sql/two-sides-of-the-ledger) | SQL | Hard | 2026-11-20 |
 | [Carry the One](./practice/python/carry-the-one) | Python | Hard | 2026-11-20 |
-| [Device Mix](./practice/spark/device-mix) | Spark | Medium | 2026-11-20 |
+| [Three of a Kind](./practice/spark/three-of-a-kind) | Spark | Medium | 2026-11-20 |
 | [Three of a Kind](./practice/sql/three-of-a-kind) | SQL | Medium | 2026-11-20 |
 | [First Name Basis](./practice/spark/first-name-basis) | Spark | Medium | 2026-11-19 |
 | [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-11-19 |
