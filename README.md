@@ -118,7 +118,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-11-23 |
 | [The Front Window](./practice/spark/the-front-window) | Spark | Easy | 2026-11-23 |
 | [The Front Window](./practice/sql/the-front-window) | SQL | Easy | 2026-11-23 |
-| [Q by Q](./practice/spark/q-by-q) | Spark | Medium | 2026-11-22 |
+| [Before the Freeze](./practice/spark/before-the-freeze) | Spark | Medium | 2026-11-22 |
 | [Top-Heavy](./practice/python/top-heavy) | Python | Easy | 2026-11-22 |
 | [Good Enough to Ship](./practice/spark/good-enough-to-ship) | Spark | Medium | 2026-11-22 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-11-22 |
