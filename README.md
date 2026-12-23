@@ -32,7 +32,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [The Weight of the Book](./practice/python/the-weight-of-the-book) | Python | Easy | 2026-12-18 |
 | [The Numbered Chair](./practice/python/the-numbered-chair) | Python | Medium | 2026-12-17 |
 | [Long Messages](./practice/spark/long-messages) | Spark | Hard | 2026-12-17 |
-| [Long Messages](./practice/sql/long-messages) | SQL | Hard | 2026-12-17 |
+| [Saying Too Much](./practice/sql/saying-too-much) | SQL | Hard | 2026-12-17 |
 | [Campaign Revenue Totals](./practice/spark/campaign-revenue-totals) | Spark | Easy | 2026-12-17 |
 | [Campaign Revenue Totals](./practice/sql/campaign-revenue-totals) | SQL | Easy | 2026-12-17 |
 | [Most Active Chat Users](./practice/spark/most-active-chat-users) | Spark | Medium | 2026-12-16 |
