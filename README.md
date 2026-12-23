@@ -125,7 +125,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Device Mix](./practice/spark/device-mix) | Spark | Medium | 2026-11-20 |
 | [Device Mix](./practice/sql/device-mix) | SQL | Medium | 2026-11-20 |
 | [Customer Full Name Concat](./practice/spark/customer-full-name-concat) | Spark | Medium | 2026-11-19 |
-| [Customer Full Name Concat](./practice/sql/customer-full-name-concat) | SQL | Medium | 2026-11-19 |
+| [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-11-19 |
 | [Days with More Edited Than Unedited Messages](./practice/spark/days-with-more-edited-than-unedited-messages) | Spark | Medium | 2026-11-19 |
 | [The Last Few](./practice/python/the-last-few) | Python | Easy | 2026-11-19 |
 | [Days with More Edited Than Unedited Messages](./practice/sql/days-with-more-edited-than-unedited-messages) | SQL | Medium | 2026-11-19 |
