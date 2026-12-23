@@ -98,7 +98,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Only Here](./practice/spark/only-here) | Spark | Hard | 2026-11-27 |
 | [Only Here](./practice/sql/only-here) | SQL | Hard | 2026-11-27 |
 | [Cloud Cost Trend Analysis](./practice/spark/cloud-cost-trend-analysis) | Spark | Medium | 2026-11-27 |
-| [Cloud Cost Trend Analysis](./practice/sql/cloud-cost-trend-analysis) | SQL | Medium | 2026-11-27 |
+| [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-11-27 |
 | [The Trapped Pool](./practice/python/the-trapped-pool) | Python | Medium | 2026-11-27 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-11-26 |
 | [Dictionary Key Intersection](./practice/python/dictionary-key-intersection) | Python | Easy | 2026-11-26 |
