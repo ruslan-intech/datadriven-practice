@@ -208,7 +208,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Taking Its Sweet Time](./practice/sql/taking-its-sweet-time) | SQL | Medium | 2026-10-05 |
 | [Above the Title](./practice/python/above-the-title) | Python | Hard | 2026-10-04 |
 | [The Ones Nobody Calls](./practice/sql/the-ones-nobody-calls) | SQL | Hard | 2026-10-04 |
-| [The Merge Counter](./practice/sql/the-merge-counter) | SQL | Hard | 2026-10-04 |
+| [No Hands on Deck](./practice/sql/no-hands-on-deck) | SQL | Hard | 2026-10-04 |
 | [Reasonable Doubt](./practice/python/reasonable-doubt) | Python | Medium | 2026-10-03 |
 | [When the Alarm Sounds](./practice/sql/when-the-alarm-sounds) | SQL | Medium | 2026-10-03 |
 | [Verbose by Design](./practice/sql/verbose-by-design) | SQL | Hard | 2026-10-03 |
