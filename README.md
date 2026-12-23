@@ -161,7 +161,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [The Long Sell](./practice/sql/the-long-sell) | SQL | Medium | 2026-11-10 |
 | [Point of Entry](./practice/spark/point-of-entry) | Spark | Hard | 2026-11-10 |
 | [Point of Entry](./practice/sql/point-of-entry) | SQL | Hard | 2026-11-10 |
-| [The Log Pulse](./practice/python/the-log-pulse) | Python | Hard | 2026-11-09 |
+| [Signs of Trouble](./practice/python/signs-of-trouble) | Python | Hard | 2026-11-09 |
 | [The Word Families](./practice/python/the-word-families) | Python | Hard | 2026-11-09 |
 | [The Second Time Around](./practice/spark/the-second-time-around) | Spark | Medium | 2026-11-09 |
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-11-09 |
