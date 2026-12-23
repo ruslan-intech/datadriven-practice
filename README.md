@@ -189,7 +189,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Left On](./practice/sql/left-on) | SQL | Hard | 2026-10-29 |
 | [Platform Speed](./practice/sql/platform-speed) | SQL | Medium | 2026-10-12 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-10-12 |
-| [Top 2 Busiest API Slots](./practice/sql/top-2-busiest-api-slots) | SQL | Hard | 2026-10-11 |
+| [The Breaking Hours](./practice/sql/the-breaking-hours) | SQL | Hard | 2026-10-11 |
 | [Average Accuracy by Framework](./practice/sql/average-accuracy-by-framework) | SQL | Hard | 2026-10-10 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-10-10 |
 | [Footprints in the Feed](./practice/python/footprints-in-the-feed) | Python | Medium | 2026-10-09 |
