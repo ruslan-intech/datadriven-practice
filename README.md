@@ -51,7 +51,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Top Average By Region](./practice/sql/top-average-by-region) | SQL | Easy | 2026-12-15 |
 | [The Shadow Cleaner](./practice/python/the-shadow-cleaner) | Python | Easy | 2026-12-15 |
 | [Top 10 Batch Jobs](./practice/spark/top-10-batch-jobs) | Spark | Medium | 2026-12-14 |
-| [Top 10 Batch Jobs](./practice/sql/top-10-batch-jobs) | SQL | Medium | 2026-12-14 |
+| [Room to Run](./practice/sql/room-to-run) | SQL | Medium | 2026-12-14 |
 | [The Repeat Review](./practice/python/the-repeat-review) | Python | Hard | 2026-12-14 |
 | [The Spaces Between](./practice/python/the-spaces-between) | Python | Hard | 2026-12-13 |
 | [Server With Most Errors](./practice/spark/server-with-most-errors) | Spark | Easy | 2026-12-13 |
