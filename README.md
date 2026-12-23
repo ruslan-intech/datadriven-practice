@@ -111,7 +111,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-11-25 |
 | [The Lion's Share](./practice/spark/the-lion-s-share) | Spark | Medium | 2026-11-25 |
 | [The Lion's Share](./practice/sql/the-lion-s-share) | SQL | Medium | 2026-11-25 |
-| [The Chunked Reader](./practice/python/the-chunked-reader) | Python | Medium | 2026-11-25 |
+| [Small Bites Only](./practice/python/small-bites-only) | Python | Medium | 2026-11-25 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-11-24 |
 | [Closing Bell](./practice/python/closing-bell) | Python | Easy | 2026-11-24 |
 | [Biggest Deployment Decline](./practice/sql/biggest-deployment-decline) | SQL | Medium | 2026-11-24 |
