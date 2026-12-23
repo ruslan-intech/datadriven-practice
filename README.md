@@ -46,7 +46,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [All Known Endpoints](./practice/spark/all-known-endpoints) | Spark | Hard | 2026-12-15 |
 | [All Known Endpoints](./practice/sql/all-known-endpoints) | SQL | Hard | 2026-12-15 |
 | [Retried Failed API Calls](./practice/spark/retried-failed-api-calls) | Spark | Hard | 2026-12-15 |
-| [Retried Failed API Calls](./practice/sql/retried-failed-api-calls) | SQL | Hard | 2026-12-15 |
+| [Give It a Minute](./practice/sql/give-it-a-minute) | SQL | Hard | 2026-12-15 |
 | [Top Average By Region](./practice/spark/top-average-by-region) | Spark | Easy | 2026-12-15 |
 | [Top Average By Region](./practice/sql/top-average-by-region) | SQL | Easy | 2026-12-15 |
 | [The Shadow Cleaner](./practice/python/the-shadow-cleaner) | Python | Easy | 2026-12-15 |
