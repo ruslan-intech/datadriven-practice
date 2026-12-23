@@ -123,7 +123,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Good Enough to Ship](./practice/spark/good-enough-to-ship) | Spark | Medium | 2026-11-22 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-11-22 |
 | [Hands Apart](./practice/python/hands-apart) | Python | Easy | 2026-11-21 |
-| [Q by Q](./practice/sql/q-by-q) | SQL | Medium | 2026-11-21 |
+| [Before the Freeze](./practice/sql/before-the-freeze) | SQL | Medium | 2026-11-21 |
 | [Two Sides of the Ledger](./practice/spark/two-sides-of-the-ledger) | Spark | Hard | 2026-11-20 |
 | [Two Sides of the Ledger](./practice/sql/two-sides-of-the-ledger) | SQL | Hard | 2026-11-20 |
 | [Carry the One](./practice/python/carry-the-one) | Python | Hard | 2026-11-20 |
