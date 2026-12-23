@@ -82,7 +82,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Window Shopping](./practice/spark/window-shopping) | Spark | Hard | 2026-12-04 |
 | [The Flat Mapper](./practice/python/the-flat-mapper) | Python | Easy | 2026-12-04 |
 | [Window Shopping](./practice/sql/window-shopping) | SQL | Hard | 2026-12-04 |
-| [Against the Grain](./practice/python/against-the-grain) | Python | Medium | 2026-12-03 |
+| [Turning the Tables](./practice/python/turning-the-tables) | Python | Medium | 2026-12-03 |
 | [Below the Line](./practice/spark/below-the-line) | Spark | Easy | 2026-12-03 |
 | [Strangers at the Door](./practice/python/strangers-at-the-door) | Python | Easy | 2026-12-03 |
 | [Who Comes Early](./practice/spark/who-comes-early) | Spark | Hard | 2026-12-02 |
