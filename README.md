@@ -69,7 +69,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Quantile Calculator](./practice/python/quantile-calculator) | Python | Hard | 2026-12-09 |
 | [Proof of Presence](./practice/spark/proof-of-presence) | Spark | Hard | 2026-12-09 |
 | [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Hard | 2026-12-09 |
-| [The Running Total](./practice/python/the-running-total) | Python | Easy | 2026-12-09 |
+| [Starting From Nothing](./practice/python/starting-from-nothing) | Python | Easy | 2026-12-09 |
 | [The Rotated Array](./practice/python/the-rotated-array) | Python | Easy | 2026-12-08 |
 | [All Green](./practice/spark/all-green) | Spark | Easy | 2026-12-08 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-08 |
