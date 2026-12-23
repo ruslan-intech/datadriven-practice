@@ -42,7 +42,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [The Price of Attention](./practice/sql/the-price-of-attention) | SQL | Easy | 2026-12-17 |
 | [Talking Back](./practice/spark/talking-back) | Spark | Medium | 2026-12-16 |
 | [Talking Back](./practice/sql/talking-back) | SQL | Medium | 2026-12-16 |
-| [Prefix Based Word Replacement](./practice/python/prefix-based-word-replacement) | Python | Medium | 2026-12-16 |
+| [Back to Our Roots](./practice/python/back-to-our-roots) | Python | Medium | 2026-12-16 |
 | [Familiar Strangers](./practice/spark/familiar-strangers) | Spark | Hard | 2026-12-15 |
 | [Familiar Strangers](./practice/sql/familiar-strangers) | SQL | Hard | 2026-12-15 |
 | [Give It a Minute](./practice/spark/give-it-a-minute) | Spark | Hard | 2026-12-15 |
