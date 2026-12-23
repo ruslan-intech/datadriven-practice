@@ -1,8 +1,8 @@
-# Metric Range Per Group
+# Miles Between Desks
 
-*The spread within each group.*
+*There's a gulf inside your department*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/metric_range_per_group)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/miles_between_desks)
 
 ## How it went
 

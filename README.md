@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Repository Commit Ranking](./practice/spark/repository-commit-ranking) | Spark | Easy | 2026-12-22 |
 | [Repository Commit Ranking](./practice/sql/repository-commit-ranking) | SQL | Easy | 2026-12-22 |
 | [Under Their Wing](./practice/sql/under-their-wing) | SQL | Hard | 2026-12-22 |
-| [Metric Range Per Group](./practice/spark/metric-range-per-group) | Spark | Easy | 2026-12-21 |
+| [Miles Between Desks](./practice/spark/miles-between-desks) | Spark | Easy | 2026-12-21 |
 | [Miles Between Desks](./practice/sql/miles-between-desks) | SQL | Easy | 2026-12-21 |
 | [The Missing Middle](./practice/spark/the-missing-middle) | Spark | Medium | 2026-12-21 |
 | [The Missing Middle](./practice/sql/the-missing-middle) | SQL | Medium | 2026-12-21 |
