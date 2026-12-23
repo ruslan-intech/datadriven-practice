@@ -216,7 +216,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Verify Commit ID Uniqueness](./practice/sql/verify-commit-id-uniqueness) | SQL | Easy | 2026-10-02 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-10-02 |
 | [The Exception Handler](./practice/python/the-exception-handler) | Python | Hard | 2026-10-01 |
-| [Mobile vs Desktop Session Duration](./practice/sql/mobile-vs-desktop-session-duration) | SQL | Hard | 2026-10-01 |
+| [Between Two Screens](./practice/sql/between-two-screens) | SQL | Hard | 2026-10-01 |
 | [Gone in Seconds](./practice/spark/gone-in-seconds) | Spark | Medium | 2026-10-01 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-10-01 |
 | [The Ones Who Finish](./practice/sql/the-ones-who-finish) | SQL | Hard | 2026-09-30 |
