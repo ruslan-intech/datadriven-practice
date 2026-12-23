@@ -115,7 +115,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Top Product Categories](./practice/sql/top-product-categories) | SQL | Easy | 2026-11-23 |
 | [Q by Q](./practice/spark/q-by-q) | Spark | Medium | 2026-11-22 |
 | [Top-Heavy](./practice/python/top-heavy) | Python | Easy | 2026-11-22 |
-| [Top Performing Models](./practice/spark/top-performing-models) | Spark | Medium | 2026-11-22 |
+| [Good Enough to Ship](./practice/spark/good-enough-to-ship) | Spark | Medium | 2026-11-22 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-11-22 |
 | [Hands Apart](./practice/python/hands-apart) | Python | Easy | 2026-11-21 |
 | [Q by Q](./practice/sql/q-by-q) | SQL | Medium | 2026-11-21 |
