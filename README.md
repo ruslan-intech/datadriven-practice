@@ -195,7 +195,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Average Accuracy by Framework](./practice/sql/average-accuracy-by-framework) | SQL | Hard | 2026-10-10 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-10-10 |
 | [Footprints in the Feed](./practice/python/footprints-in-the-feed) | Python | Medium | 2026-10-09 |
-| [Services at Median Uptime](./practice/sql/services-at-median-uptime) | SQL | Hard | 2026-10-09 |
+| [Barely Standing](./practice/sql/barely-standing) | SQL | Hard | 2026-10-09 |
 | [Big Hello, Big Goodbye](./practice/sql/big-hello-big-goodbye) | SQL | Hard | 2026-10-09 |
 | [First Time Learners Per Day](./practice/sql/first-time-learners-per-day) | SQL | Medium | 2026-10-08 |
 | [The Even Checkpoint](./practice/python/the-even-checkpoint) | Python | Easy | 2026-10-08 |
