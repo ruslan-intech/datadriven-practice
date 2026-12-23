@@ -213,7 +213,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Non-Bot Acknowledged Alerts](./practice/sql/non-bot-acknowledged-alerts) | SQL | Medium | 2026-10-03 |
 | [Verbose by Design](./practice/sql/verbose-by-design) | SQL | Hard | 2026-10-03 |
 | [Greeting Formatter Class](./practice/python/greeting-formatter-class) | Python | Medium | 2026-10-02 |
-| [Verify Commit ID Uniqueness](./practice/sql/verify-commit-id-uniqueness) | SQL | Easy | 2026-10-02 |
+| [Phantom Engineers](./practice/sql/phantom-engineers) | SQL | Easy | 2026-10-02 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-10-02 |
 | [The Exception Handler](./practice/python/the-exception-handler) | Python | Hard | 2026-10-01 |
 | [Between Two Screens](./practice/sql/between-two-screens) | SQL | Hard | 2026-10-01 |
