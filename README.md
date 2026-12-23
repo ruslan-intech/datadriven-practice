@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Highest Draw](./practice/python/the-highest-draw) | Python | Medium | 2026-12-23 |
 | [Many Receipts, Few Faces](./practice/spark/many-receipts-few-faces) | Spark | Easy | 2026-12-23 |
 | [Many Receipts, Few Faces](./practice/sql/many-receipts-few-faces) | SQL | Easy | 2026-12-23 |
 | [High-Output Creators](./practice/spark/high-output-creators) | Spark | Medium | 2026-12-22 |
