@@ -215,7 +215,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Small Ones First](./practice/python/small-ones-first) | Python | Medium | 2026-10-02 |
 | [Phantom Engineers](./practice/sql/phantom-engineers) | SQL | Easy | 2026-10-02 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-10-02 |
-| [The Exception Handler](./practice/python/the-exception-handler) | Python | Hard | 2026-10-01 |
+| [A Messy Split](./practice/python/a-messy-split) | Python | Hard | 2026-10-01 |
 | [Between Two Screens](./practice/sql/between-two-screens) | SQL | Hard | 2026-10-01 |
 | [Gone in Seconds](./practice/spark/gone-in-seconds) | Spark | Medium | 2026-10-01 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-10-01 |
