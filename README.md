@@ -67,7 +67,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Trouble in the Fleet](./practice/sql/trouble-in-the-fleet) | SQL | Easy | 2026-12-13 |
 | [Yesterday's Crown](./practice/sql/yesterday-s-crown) | SQL | Hard | 2026-12-12 |
 | [The Velvet Rope](./practice/python/the-velvet-rope) | Python | Medium | 2026-12-12 |
-| [Symmetric Reply Network](./practice/sql/symmetric-reply-network) | SQL | Hard | 2026-12-12 |
+| [Per My Last Message](./practice/sql/per-my-last-message) | SQL | Hard | 2026-12-12 |
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-12-11 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-12-11 |
 | [Well Read](./practice/python/well-read) | Python | Hard | 2026-12-11 |
