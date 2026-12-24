@@ -34,7 +34,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Across the Aisles](./practice/spark/across-the-aisles) | Spark | Hard | 2026-12-19 |
 | [Down the Line](./practice/python/down-the-line) | Python | Medium | 2026-12-19 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-12-19 |
-| [The Weight of the Book](./practice/python/the-weight-of-the-book) | Python | Easy | 2026-12-18 |
+| [The Heaviest Basket](./practice/python/the-heaviest-basket) | Python | Easy | 2026-12-18 |
 | [Beyond the Podium](./practice/python/beyond-the-podium) | Python | Medium | 2026-12-17 |
 | [Saying Too Much](./practice/spark/saying-too-much) | Spark | Hard | 2026-12-17 |
 | [Saying Too Much](./practice/sql/saying-too-much) | SQL | Hard | 2026-12-17 |
