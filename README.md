@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Pods in Distress](./practice/sql/pods-in-distress) | SQL | Easy | 2026-12-24 |
 | [Expensive Neighbors](./practice/spark/expensive-neighbors) | Spark | Easy | 2026-12-24 |
 | [Expensive Neighbors](./practice/sql/expensive-neighbors) | SQL | Easy | 2026-12-24 |
 | [The Quiet Months](./practice/spark/the-quiet-months) | Spark | Hard | 2026-12-24 |
