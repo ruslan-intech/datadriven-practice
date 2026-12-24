@@ -78,7 +78,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Once and Only Once](./practice/sql/once-and-only-once) | SQL | Medium | 2026-12-06 |
 | [Flag Check](./practice/spark/flag-check) | Spark | Easy | 2026-12-05 |
 | [Know Your Place](./practice/python/know-your-place) | Python | Medium | 2026-12-05 |
-| [Flag Check](./practice/sql/flag-check) | SQL | Easy | 2026-12-05 |
+| [Who Left This On](./practice/sql/who-left-this-on) | SQL | Easy | 2026-12-05 |
 | [Window Shopping](./practice/spark/window-shopping) | Spark | Hard | 2026-12-04 |
 | [Mixed Signals](./practice/python/mixed-signals) | Python | Easy | 2026-12-04 |
 | [Window Shopping](./practice/sql/window-shopping) | SQL | Hard | 2026-12-04 |
