@@ -80,7 +80,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Know Your Place](./practice/python/know-your-place) | Python | Medium | 2026-12-05 |
 | [Flag Check](./practice/sql/flag-check) | SQL | Easy | 2026-12-05 |
 | [Window Shopping](./practice/spark/window-shopping) | Spark | Hard | 2026-12-04 |
-| [The Flat Mapper](./practice/python/the-flat-mapper) | Python | Easy | 2026-12-04 |
+| [Mixed Signals](./practice/python/mixed-signals) | Python | Easy | 2026-12-04 |
 | [Window Shopping](./practice/sql/window-shopping) | SQL | Hard | 2026-12-04 |
 | [Turning the Tables](./practice/python/turning-the-tables) | Python | Medium | 2026-12-03 |
 | [Below the Line](./practice/spark/below-the-line) | Spark | Easy | 2026-12-03 |
