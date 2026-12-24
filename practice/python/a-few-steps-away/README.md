@@ -1,8 +1,8 @@
-# The Shortest Route
+# A Few Steps Away
 
-*Fewer hops is always better.*
+*We may never reach the end*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/the_shortest_route)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/a_few_steps_away)
 
 ## How it went
 

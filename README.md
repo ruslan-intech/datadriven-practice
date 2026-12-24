@@ -154,7 +154,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [The Floor Price](./practice/sql/the-floor-price) | SQL | Medium | 2026-11-13 |
 | [Radio Silence](./practice/spark/radio-silence) | Spark | Hard | 2026-11-12 |
 | [Radio Silence](./practice/sql/radio-silence) | SQL | Hard | 2026-11-12 |
-| [The Shortest Route](./practice/python/the-shortest-route) | Python | Hard | 2026-11-12 |
+| [A Few Steps Away](./practice/python/a-few-steps-away) | Python | Hard | 2026-11-12 |
 | [Against the House](./practice/python/against-the-house) | Python | Medium | 2026-11-11 |
 | [The Long Sell](./practice/spark/the-long-sell) | Spark | Medium | 2026-11-10 |
 | [Breaking Ranks](./practice/python/breaking-ranks) | Python | Easy | 2026-11-10 |
