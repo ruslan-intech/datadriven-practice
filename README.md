@@ -76,7 +76,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [The Version Parade](./practice/python/the-version-parade) | Python | Medium | 2026-12-07 |
 | [The High Rollers](./practice/python/the-high-rollers) | Python | Hard | 2026-12-06 |
 | [Once and Only Once](./practice/sql/once-and-only-once) | SQL | Medium | 2026-12-06 |
-| [Flag Check](./practice/spark/flag-check) | Spark | Easy | 2026-12-05 |
+| [Who Left This On](./practice/spark/who-left-this-on) | Spark | Easy | 2026-12-05 |
 | [Know Your Place](./practice/python/know-your-place) | Python | Medium | 2026-12-05 |
 | [Who Left This On](./practice/sql/who-left-this-on) | SQL | Easy | 2026-12-05 |
 | [Window Shopping](./practice/spark/window-shopping) | Spark | Hard | 2026-12-04 |
