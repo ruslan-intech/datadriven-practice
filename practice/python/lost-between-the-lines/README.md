@@ -1,8 +1,8 @@
-# The Zigzag Encoder
+# Lost Between the Lines
 
-*The message snakes its way across the rails.*
+*The old printer won't write straight*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_zigzag_encoder)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/lost_between_the_lines)
 
 ## How it went
 
