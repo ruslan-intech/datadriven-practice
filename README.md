@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Proof of Life](./practice/spark/proof-of-life) | Spark | Easy | 2026-12-24 |
 | [Proof of Life](./practice/sql/proof-of-life) | SQL | Easy | 2026-12-24 |
 | [Pods in Distress](./practice/spark/pods-in-distress) | Spark | Easy | 2026-12-24 |
 | [Pods in Distress](./practice/sql/pods-in-distress) | SQL | Easy | 2026-12-24 |
