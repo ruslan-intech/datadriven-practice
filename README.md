@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Quiet Months](./practice/sql/the-quiet-months) | SQL | Hard | 2026-12-24 |
 | [The Crowded Doorstep](./practice/python/the-crowded-doorstep) | Python | Medium | 2026-12-24 |
 | [Money in Motion](./practice/spark/money-in-motion) | Spark | Medium | 2026-12-23 |
 | [Money in Motion](./practice/sql/money-in-motion) | SQL | Medium | 2026-12-23 |
