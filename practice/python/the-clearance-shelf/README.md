@@ -1,6 +1,6 @@
 # The Clearance Shelf
 
-*On this shelf, every tag leans on the ones that come after.*
+*Full price hides at the end*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_clearance_shelf)
 
