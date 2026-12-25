@@ -1,6 +1,6 @@
 # Until Relieved
 
-*Every deploy stands its post until the next one arrives. Find the ones that stood longest.*
+*Your replacement is already in staging*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/until_relieved)
 
