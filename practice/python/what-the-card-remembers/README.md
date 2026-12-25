@@ -1,6 +1,6 @@
 # What the Card Remembers
 
-*A hold on your money is never a single moment. Rebuild the windows it actually lived in.*
+*Your own money was off limits*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/what_the_card_remembers)
 
