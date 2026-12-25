@@ -1,6 +1,6 @@
 # The Velvet Rope
 
-*Some users get in. Others wait outside until the window resets.*
+*Being a regular gets you bounced*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_velvet_rope)
 
