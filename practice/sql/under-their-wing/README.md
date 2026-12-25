@@ -1,6 +1,6 @@
 # Under Their Wing
 
-*Whose team buys the priciest things?*
+*Expensive taste runs in the team*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/under_their_wing)
 
