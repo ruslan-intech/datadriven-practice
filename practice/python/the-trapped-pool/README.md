@@ -1,6 +1,6 @@
 # The Trapped Pool
 
-*What collects in the valleys after the rain?*
+*The storm left without its water*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_trapped_pool)
 
