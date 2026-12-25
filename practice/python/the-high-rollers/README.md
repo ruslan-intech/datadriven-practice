@@ -1,6 +1,6 @@
 # The High Rollers
 
-*Not every gambler bets the same - some wager far more than others.*
+*Nickel bets got Grandma the penthouse*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/the_high_rollers)
 
