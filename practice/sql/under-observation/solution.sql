@@ -11,5 +11,7 @@ WITH cte AS (
 )
 SELECT 
   svc_name,
-  MAX( cnt_2026 - cnt_2025 ) AS deploy_growth
+  cnt_2026 - cnt_2025 AS deploy_growth
 FROM cte
+ORDER BY deploy_growth DESC, svc_name
+LIMIT 1;
