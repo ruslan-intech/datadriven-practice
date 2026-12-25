@@ -1,6 +1,6 @@
 # Well Read
 
-*3 picks, no shelf twice. Make them count.*
+*One romance is all you get*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/well_read)
 
