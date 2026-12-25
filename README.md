@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Trend Spotter](./practice/spark/trend-spotter) | Spark | Medium | 2026-12-25 |
 | [Trend Spotter](./practice/sql/trend-spotter) | SQL | Medium | 2026-12-25 |
 | [Under Observation](./practice/spark/under-observation) | Spark | Medium | 2026-12-25 |
 | [The Cold Aisle](./practice/python/the-cold-aisle) | Python | Medium | 2026-12-25 |
