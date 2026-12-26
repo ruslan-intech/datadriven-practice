@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Scorched Earth Reviews](./practice/spark/the-scorched-earth-reviews) | Spark | Easy | 2026-12-26 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-12-26 |
 | [The Whole Tab](./practice/spark/the-whole-tab) | Spark | Easy | 2026-12-26 |
 | [The Whole Tab](./practice/sql/the-whole-tab) | SQL | Easy | 2026-12-26 |
