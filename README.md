@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Critical Company](./practice/spark/critical-company) | Spark | Easy | 2026-12-26 |
 | [Critical Company](./practice/sql/critical-company) | SQL | Easy | 2026-12-26 |
 | [Where the Lines Break](./practice/python/where-the-lines-break) | Python | Easy | 2026-12-26 |
 | [The Scorched Earth Reviews](./practice/spark/the-scorched-earth-reviews) | Spark | Easy | 2026-12-26 |
