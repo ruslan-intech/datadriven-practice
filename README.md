@@ -4,6 +4,14 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 <!-- datadriven:index:start -->
 
+## The Weekly
+
+1 data engineering challenge a week on hidden production data, graded blind at the freeze.
+
+| Week | Score | Rank | |
+|---|---:|---|---|
+| [Week 15: The Span](./weekly/week-15-the-span) | 0.5008 | #10 of 16 | [brief](https://datadriven.io/community/week-15) |
+
 ## Practice
 
 | Problem | Domain | Difficulty | Solved |
