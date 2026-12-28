@@ -16,6 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Back at the Store](./practice/sql/back-at-the-store) | SQL | Easy | 2026-12-28 |
 | [A Crowd of One](./practice/spark/a-crowd-of-one) | Spark | Medium | 2026-12-28 |
 | [A Crowd of One](./practice/sql/a-crowd-of-one) | SQL | Medium | 2026-12-28 |
 | [Back Within the Week](./practice/spark/back-within-the-week) | Spark | Medium | 2026-12-28 |
