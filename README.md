@@ -16,6 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [A Crowd of One](./practice/sql/a-crowd-of-one) | SQL | Medium | 2026-12-28 |
 | [Back Within the Week](./practice/spark/back-within-the-week) | Spark | Medium | 2026-12-28 |
 | [Back Within the Week](./practice/sql/back-within-the-week) | SQL | Medium | 2026-12-28 |
 | [Raise Season](./practice/spark/raise-season) | Spark | Medium | 2026-12-28 |
