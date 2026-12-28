@@ -2,7 +2,7 @@
 
 *Full price hides at the end*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_clearance_shelf)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_clearance_shelf)
 
 ## How it went
 
