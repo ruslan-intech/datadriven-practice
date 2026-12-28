@@ -21,7 +21,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Second in Line](./practice/python/second-in-line) | Python | Medium | 2026-12-28 |
 | [Active Duo](./practice/spark/active-duo) | Spark | Easy | 2026-12-27 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-12-27 |
-| [The Quiet Shelf](./practice/spark/the-quiet-shelf) | Spark | Hard | 2026-12-27 |
+| [The Quiet Shelf](./practice/spark/the-quiet-shelf) | Spark | Easy | 2026-12-27 |
 | [The Breaking Hours](./practice/spark/the-breaking-hours) | Spark | Hard | 2026-12-27 |
 | [The Long Way Up](./practice/python/the-long-way-up) | Python | Easy | 2026-12-27 |
 | [The Quiet Shelf](./practice/sql/the-quiet-shelf) | SQL | Easy | 2026-12-27 |
