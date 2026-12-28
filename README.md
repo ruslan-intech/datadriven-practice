@@ -16,6 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Raise Season](./practice/sql/raise-season) | SQL | Medium | 2026-12-28 |
 | [Second in Line](./practice/python/second-in-line) | Python | Medium | 2026-12-28 |
 | [Active Duo](./practice/spark/active-duo) | Spark | Easy | 2026-12-27 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-12-27 |
