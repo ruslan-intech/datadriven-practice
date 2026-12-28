@@ -36,7 +36,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [The Premium Shelf](./practice/sql/the-premium-shelf) | SQL | Hard | 2026-12-26 |
 | [The Long Way Down](./practice/python/the-long-way-down) | Python | Medium | 2026-12-26 |
 | [Nobody's Byline](./practice/spark/nobody-s-byline) | Spark | Hard | 2026-12-26 |
-| [Nobody's Byline](./practice/sql/nobody-s-byline) | SQL | Hard | 2026-12-26 |
+| [Nobody's Byline](./practice/sql/nobody-s-byline) | SQL | Easy | 2026-12-26 |
 | [Trend Spotter](./practice/spark/trend-spotter) | Spark | Medium | 2026-12-25 |
 | [Trend Spotter](./practice/sql/trend-spotter) | SQL | Medium | 2026-12-25 |
 | [Under Observation](./practice/spark/under-observation) | Spark | Medium | 2026-12-25 |
