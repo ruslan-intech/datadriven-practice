@@ -266,7 +266,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [The Ones Who Finish](./practice/sql/the-ones-who-finish) | SQL | Hard | 2026-09-30 |
 | [Name Recognition](./practice/spark/name-recognition) | Spark | Medium | 2026-09-30 |
 | [Name Recognition](./practice/sql/name-recognition) | SQL | Medium | 2026-09-30 |
-| [Acceptable Losses](./practice/sql/acceptable-losses) | SQL | Easy | 2026-05-31 |
+| [Acceptable Losses](./practice/sql/acceptable-losses) | SQL | Medium | 2026-05-31 |
 
 <!-- datadriven:index:end -->
 
