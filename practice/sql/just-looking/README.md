@@ -12,6 +12,7 @@
 | Accepted | on the first submission |
 | Time | 16 min |
 | Hints | 1 hint |
+| Query complexity | O(n), optimal |
 | Concepts | Counting, Common Table Expressions, Deduplication, Inner Joins, Join Cardinality, Multiple JOINs, Query Basics, Filtering |
 
 The accepted solution is in [`solution.sql`](./solution.sql).

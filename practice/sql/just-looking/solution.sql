@@ -1,20 +1,24 @@
-WITH usr AS (
+WITH electronics_buyers AS (
   SELECT DISTINCT
-    T.user_id  
-  FROM transactions T
-  JOIN products P
-  ON P.product_id = T.product_id
-  WHERE P.category = 'Electronics'
+    t.user_id
+  FROM transactions AS t
+  JOIN products AS p
+    ON p.product_id = t.product_id
+  WHERE p.category = 'Electronics'
 ),
-out AS (
-  SELECT 
-    PV.user_id,
-    COUNT(*) AS cnt
-  FROM page_views PV
-  JOIN usr T
-  ON PV.user_id = T.user_id
-  GROUP BY PV.user_id
+buyer_count AS (
+  SELECT
+    COUNT(*) AS buyers
+  FROM electronics_buyers
+),
+visit_count AS (
+  SELECT
+    COUNT(*) AS total_views
+  FROM page_views AS pv
+  JOIN electronics_buyers AS b
+    ON b.user_id = pv.user_id
 )
-SELECT 
-  AVG(cnt) AS avg_page_views
-FROM out
+SELECT
+  vc.total_views * 1.0 / bc.buyers AS avg_page_views
+FROM visit_count AS vc
+CROSS JOIN buyer_count AS bc
