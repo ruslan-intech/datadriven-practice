@@ -23,7 +23,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-12-27 |
 | [The Quiet Shelf](./practice/spark/the-quiet-shelf) | Spark | Hard | 2026-12-27 |
 | [The Breaking Hours](./practice/spark/the-breaking-hours) | Spark | Hard | 2026-12-27 |
-| [The Long Way Up](./practice/python/the-long-way-up) | Python | Medium | 2026-12-27 |
+| [The Long Way Up](./practice/python/the-long-way-up) | Python | Easy | 2026-12-27 |
 | [The Quiet Shelf](./practice/sql/the-quiet-shelf) | SQL | Easy | 2026-12-27 |
 | [Critical Company](./practice/spark/critical-company) | Spark | Easy | 2026-12-26 |
 | [Critical Company](./practice/sql/critical-company) | SQL | Easy | 2026-12-26 |
