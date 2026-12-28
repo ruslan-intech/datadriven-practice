@@ -18,7 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 |---|---|---|---|
 | [Raise Season](./practice/spark/raise-season) | Spark | Medium | 2026-12-28 |
 | [Raise Season](./practice/sql/raise-season) | SQL | Medium | 2026-12-28 |
-| [Second in Line](./practice/python/second-in-line) | Python | Medium | 2026-12-28 |
+| [Second in Line](./practice/python/second-in-line) | Python | Easy | 2026-12-28 |
 | [Active Duo](./practice/spark/active-duo) | Spark | Easy | 2026-12-27 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-12-27 |
 | [The Quiet Shelf](./practice/spark/the-quiet-shelf) | Spark | Easy | 2026-12-27 |
