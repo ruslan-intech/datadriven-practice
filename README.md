@@ -16,6 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Most We Share](./practice/python/the-most-we-share) | Python | Medium | 2026-12-29 |
 | [Back at the Store](./practice/spark/back-at-the-store) | Spark | Easy | 2026-12-28 |
 | [Back at the Store](./practice/sql/back-at-the-store) | SQL | Easy | 2026-12-28 |
 | [A Crowd of One](./practice/spark/a-crowd-of-one) | Spark | Medium | 2026-12-28 |
