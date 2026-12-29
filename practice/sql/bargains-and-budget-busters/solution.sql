@@ -1,30 +1,32 @@
-WITH un AS (
+WITH cte AS (
   SELECT 
-    region,
     svc_name,
+    region,
     amount
   FROM cloud_costs
   WHERE amount IS NOT NULL
-  UNION ALL
-  SELECT
-    region,
+    UNION ALL
+  SELECT 
     svc_name,
+    region,
     amount
   FROM cost_allocs
   WHERE amount IS NOT NULL
 ),
 rn AS (
-    SELECT 
-        region,
-        svc_name,
-        ROW_NUMBER() OVER(PARTITION BY region ORDER BY amount DESC) most_expensive,
-        ROW_NUMBER() OVER(PARTITION BY region ORDER BY amount) CHEAPEST
-    FROM un
+  SELECT 
+      svc_name,
+      region,
+      amount,
+      ROW_NUMBER() OVER(PARTITION BY region ORDER BY amount DESC) AS rn_max,
+      ROW_NUMBER() OVER(PARTITION BY region ORDER BY amount ASC) AS rn_min
+  FROM cte  
+  QUALIFY ROW_NUMBER() OVER(PARTITION BY region ORDER BY amount DESC) = 1 
+      OR ROW_NUMBER() OVER(PARTITION BY region ORDER BY amount ASC) = 1
 )
-SELECT
+SELECT 
   region,
-  max(CASE WHEN most_expensive = 1 THEN svc_name END) AS most_expensive,   -- 2)
-  max(CASE WHEN CHEAPEST  = 1 THEN svc_name END) AS cheapest          -- 2)
+  max(CASE WHEN rn_max = 1 THEN svc_name END) AS most_expensive,
+  min(CASE WHEN rn_min = 1 THEN svc_name END) AS cheapest
 FROM rn
 GROUP BY region
-ORDER BY region;
