@@ -16,6 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Class of February](./practice/spark/class-of-february) | Spark | Easy | 2026-12-29 |
 | [Class of February](./practice/sql/class-of-february) | SQL | Easy | 2026-12-29 |
 | [While Supplies Last](./practice/spark/while-supplies-last) | Spark | Medium | 2026-12-29 |
 | [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-12-29 |
