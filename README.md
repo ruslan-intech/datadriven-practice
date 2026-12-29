@@ -16,6 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-12-29 |
 | [What Monday Remembers](./practice/sql/what-monday-remembers) | SQL | Medium | 2026-12-29 |
 | [Personal Worst](./practice/spark/personal-worst) | Spark | Medium | 2026-12-29 |
 | [Personal Worst](./practice/sql/personal-worst) | SQL | Medium | 2026-12-29 |
