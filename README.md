@@ -16,6 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Night After Night](./practice/sql/night-after-night) | SQL | Medium | 2026-12-30 |
 | [Last Key Standing](./practice/spark/last-key-standing) | Spark | Easy | 2026-12-29 |
 | [Last Key Standing](./practice/sql/last-key-standing) | SQL | Easy | 2026-12-29 |
 | [Class of February](./practice/spark/class-of-february) | Spark | Easy | 2026-12-29 |
