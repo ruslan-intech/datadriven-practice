@@ -16,6 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [What the Ledger Remembers](./practice/python/what-the-ledger-remembers) | Python | Easy | 2026-12-30 |
 | [Night After Night](./practice/spark/night-after-night) | Spark | Medium | 2026-12-30 |
 | [Night After Night](./practice/sql/night-after-night) | SQL | Medium | 2026-12-30 |
 | [Last Key Standing](./practice/spark/last-key-standing) | Spark | Easy | 2026-12-29 |
