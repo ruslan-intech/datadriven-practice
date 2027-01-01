@@ -16,6 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [North of the Line](./practice/sql/north-of-the-line) | SQL | Medium | 2027-01-01 |
 | [Portrait of the Ordinary](./practice/python/portrait-of-the-ordinary) | Python | Easy | 2026-12-30 |
 | [One Rung Down](./practice/sql/one-rung-down) | SQL | Medium | 2026-12-30 |
 | [Under Heavy Load](./practice/sql/under-heavy-load) | SQL | Easy | 2026-12-30 |
