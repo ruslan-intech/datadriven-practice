@@ -8,7 +8,7 @@ WITH cte AS (
   AND err_msg IS NOT NULL
   QUALIFY DATE_DIFF('minute', call_time, LAG(call_time) OVER (
       PARTITION BY  user_id, endpoint ORDER BY call_time)
-    ) < 5
+    ) <= 5
 )
 SELECT 
     user_id,
