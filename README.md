@@ -16,6 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Where the Week Begins](./practice/python/where-the-week-begins) | Python | Hard | 2027-01-01 |
 | [North of the Line](./practice/spark/north-of-the-line) | Spark | Medium | 2027-01-01 |
 | [North of the Line](./practice/sql/north-of-the-line) | SQL | Medium | 2027-01-01 |
 | [Portrait of the Ordinary](./practice/python/portrait-of-the-ordinary) | Python | Easy | 2026-12-30 |
