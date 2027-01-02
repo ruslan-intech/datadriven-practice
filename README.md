@@ -16,6 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mr_rus), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Below the Boardroom](./practice/spark/below-the-boardroom) | Spark | Easy | 2027-01-02 |
 | [Almost Too Much](./practice/python/almost-too-much) | Python | Medium | 2027-01-02 |
 | [Below the Boardroom](./practice/sql/below-the-boardroom) | SQL | Easy | 2027-01-02 |
 | [Where the Week Begins](./practice/python/where-the-week-begins) | Python | Hard | 2027-01-01 |
